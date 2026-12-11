@@ -1253,11 +1253,13 @@
     const drawer = document.getElementById('mobile-drawer');
     const menuIcon = document.getElementById('menu-icon');
 
-    menuBtn.addEventListener('click', () => {
-      const isOpen = !drawer.classList.contains('hidden');
-      drawer.classList.toggle('hidden');
-      menuIcon.className = isOpen ? 'fa-solid fa-bars text-lg' : 'fa-solid fa-xmark text-lg';
-    });
+    if (menuBtn && drawer && menuIcon) {
+      menuBtn.addEventListener('click', () => {
+        const isOpen = !drawer.classList.contains('hidden');
+        drawer.classList.toggle('hidden');
+        menuIcon.className = isOpen ? 'fa-solid fa-bars text-lg' : 'fa-solid fa-xmark text-lg';
+      });
+    }
 
     document.querySelectorAll('.mobile-drawer-link').forEach(link => {
       link.addEventListener('click', () => {
@@ -1302,9 +1304,8 @@
       });
     });
 
-    // Initialize immediately
-    renderSkills();
-    renderProjects();
+    try { renderSkills(); } catch(e) { console.error(e); }
+try { renderProjects(); } catch(e) { console.error(e); }
   </script>
   <script src="/layout/load.js"></script>
 </body>
