@@ -1,614 +1,1327 @@
-
 <!DOCTYPE html>
-<html lang="id" class="scroll-smooth overflow-x-hidden">
+<html lang="id" class="scroll-smooth">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Acep Triana - System Administrator & Full-Stack Developer</title>
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-    <script src="https://unpkg.com/lucide@latest"></script>
-    <link rel="stylesheet" href="/assets/css/index.css">
-    <link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon-16x16.png">
-    <link rel="icon" href="/assets/img/favicon.ico">
-    <meta name="description" content="Portofolio profesional Acep Triana. Menampilkan pengalaman, keahlian di bidang System Administrator, Web3, dan proyek-proyek IT modern.">
-    <meta name="keywords" content="Acep Triana, Portofolio IT, System Administrator, Web3, Smart Contract, Network Engineer, Developer, Linux">
-    <meta name="author" content="Acep Triana">
-    <link rel="canonical" href="https://www.aceptriana.my.id/">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://www.aceptriana.my.id/">
-    <meta property="og:title" content="Acep Triana - System Administrator & Full-Stack Developer">
-    <meta property="og:description" content="Portofolio profesional Acep Triana. Menampilkan pengalaman, keahlian di bidang System Administrator, Web3, dan proyek-proyek IT modern.">
-    <meta property="og:image" content="https://www.aceptriana.my.id/assets/img/about.jfif">
-    <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://www.aceptriana.my.id/">
-    <meta property="twitter:title" content="Acep Triana - System Administrator & Full-Stack Developer">
-    <meta property="twitter:description" content="Portofolio profesional Acep Triana. Menampilkan pengalaman, keahlian di bidang System Administrator, Web3, dan proyek-proyek IT modern.">
-    <meta property="twitter:image" content="https://www.aceptriana.my.id/assets/img/about.jfif">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Acep Triana â€” System Administrator & Full-Stack Web3 Developer</title>
+  <meta name="description"
+    content="Portofolio profesional Acep Triana. System Administrator bersertifikat RHCSA, Full-Stack Developer, dan spesialis Web3 & DApps." />
+  <link rel="canonical" href="https://www.aceptriana.my.id/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.aceptriana.my.id/" />
+  <meta property="og:title" content="Acep Triana â€” System Administrator & Full-Stack Web3 Developer" />
+  <meta property="og:description"
+    content="Portofolio profesional Acep Triana. System Administrator bersertifikat RHCSA, Full-Stack Developer, dan spesialis Web3 & DApps." />
+  <meta property="og:image" content="https://www.aceptriana.my.id/assets/img/about.jfif" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Acep Triana",
+    "url": "https://www.aceptriana.my.id/",
+    "image": "https://www.aceptriana.my.id/assets/img/about.jfif",
+    "jobTitle": "Direktur IT, System Administrator & Full-Stack Web3 Developer",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "PT Alfatih Meridian Group"
+    },
+    "sameAs": [
+      "https://github.com/aceptriana",
+      "https://linkedin.com/in/aceptriana"
+    ]
+  }
+  </script>
+
+  <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet" />
+
+  <!-- Font Awesome for crisp UI & Tech icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Built Tailwind CSS -->
+  <link rel="stylesheet" href="/assets/css/index.css" />
+  <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg" />
 </head>
-<body class="bg-background text-textPrimary font-sans antialiased overflow-x-hidden selection:bg-primary/30 selection:text-white">
-    <div id="header-placeholder"></div>
-    <main class="pt-24">
-        <section id="home" class="container mx-auto px-4 md:px-6 py-8 md:py-12" data-aos="fade-up">
-            <div class="flex flex-col-reverse lg:flex-row items-center justify-between gap-8 md:gap-12">
-                <div class="w-full lg:w-1/2 space-y-6 z-10">
-                    <h1 class="text-3xl md:text-4xl lg:text-5xl font-bold leading-tight">
-                        Halo, <br>
-                        Saya <span class="text-gradient">Acep Triana</span>
-                    </h1>
-                    <p class="text-textSecondary text-lg max-w-xl leading-relaxed">
-                        System Administrator bersertifikat RHCSA dan Full-Stack Developer yang berspesialisasi dalam pengembangan Web3 & DApps.
-                    </p>
-                    <div class="mt-6 glass-panel rounded-xl overflow-hidden border border-white/10 shadow-2xl w-full max-w-lg z-20 relative" data-aos="fade-up" data-aos-delay="200">
-                        <div class="bg-surface2 px-4 py-2 border-b border-white/5 flex items-center space-x-2">
-                            <div class="w-3 h-3 rounded-full bg-red-500"></div>
-                            <div class="w-3 h-3 rounded-full bg-yellow-500"></div>
-                            <div class="w-3 h-3 rounded-full bg-green-500"></div>
-                            <span class="text-xs text-textSecondary ml-4 font-mono">guest@acep-server:~</span>
-                        </div>
-                        <div class="p-4 bg-background/80 font-mono text-sm h-auto min-h-[16rem] overflow-hidden flex flex-col justify-center" id="terminal-body">
-                            <div class="flex items-center text-green-400">
-                                <span class="mr-2">➜</span>
-                                <span class="text-white">~</span>
-                                <span class="mx-2 text-textSecondary">$</span>
-                                <span id="typewriter" class="text-white"></span><span class="animate-pulse inline-block w-2 h-4 bg-white/50 ml-1"></span>
-                            </div>
-                            <div id="terminal-output" class="text-textSecondary mt-2 whitespace-pre-line hidden"></div>
-                            <div id="terminal-actions" class="flex flex-wrap items-center gap-3 pt-3 mt-2 hidden opacity-0 transition-opacity duration-700">
-                                <a href="/proyek" class="flex items-center space-x-2 bg-primary hover:bg-primaryHover text-white px-4 py-2 rounded font-medium transition-colors border border-primary text-xs shadow-lg shadow-primary/25">
-                                    <span>Lihat Proyek Saya</span>
-                                    <i data-lucide="arrow-right" class="w-3 h-3"></i>
-                                </a>
-                                <a href="#" class="flex items-center space-x-2 bg-surface2 hover:bg-white/10 text-white px-4 py-2 rounded font-medium transition-colors border border-white/10 text-xs">
-                                    <span>Unduh CV</span>
-                                    <i data-lucide="download" class="w-3 h-3"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="mt-8 grid grid-cols-2 md:flex flex-wrap gap-3 z-20 relative" data-aos="fade-up" data-aos-delay="300">
-                        <a href="/pendidikan" class="flex items-center justify-center md:justify-start space-x-2 glass-panel hover:border-primary/50 text-textSecondary hover:text-white px-4 py-2.5 rounded-lg text-sm font-medium transition-colors border border-white/10">
-                            <i data-lucide="graduation-cap" class="w-4 h-4"></i>
-                            <span>Pendidikan</span>
-                        </a>
-                        <a href="/pengalaman" class="flex items-center justify-center md:justify-start space-x-2 glass-panel hover:border-primary/50 text-textSecondary hover:text-white px-4 py-2.5 rounded-lg text-sm font-medium transition-colors border border-white/10">
-                            <i data-lucide="briefcase" class="w-4 h-4"></i>
-                            <span>Pengalaman</span>
-                        </a>
-                        <a href="/keahlian" class="flex items-center justify-center md:justify-start space-x-2 glass-panel hover:border-primary/50 text-textSecondary hover:text-white px-4 py-2.5 rounded-lg text-sm font-medium transition-colors border border-white/10">
-                            <i data-lucide="wrench" class="w-4 h-4"></i>
-                            <span>Keahlian</span>
-                        </a>
-                        <a href="/sertifikat" class="flex items-center justify-center md:justify-start space-x-2 glass-panel hover:border-primary/50 text-textSecondary hover:text-white px-4 py-2.5 rounded-lg text-sm font-medium transition-colors border border-white/10">
-                            <i data-lucide="award" class="w-4 h-4"></i>
-                            <span>Sertifikasi</span>
-                        </a>
-                    </div>
-                </div>
-                <div class="w-full lg:w-1/2 relative flex justify-center lg:justify-end z-10">
-                    <div class="absolute inset-0 flex items-center justify-center opacity-30 pointer-events-none">
-                        <svg width="400" height="400" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg" class="text-primary animate-pulse">
-                            <path d="M200 25L351.554 112.5V287.5L200 375L48.4455 287.5V112.5L200 25Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
-                        </svg>
-                    </div>
-                    <div class="relative w-72 h-72 md:w-96 md:h-96 rounded-full overflow-hidden border-4 border-primary z-20 shadow-lg shadow-primary/20">
-                         <img src="/assets/img/about.jfif" alt="Acep Triana" class="w-full h-full object-cover object-top">
-                    </div>
-                    <div class="absolute top-10 right-0 lg:-right-10 glass-panel p-3 rounded-xl border border-white/10 animate-bounce" style="animation-duration: 3s;">
-                        <i data-lucide="code" class="w-8 h-8 text-primary"></i>
-                    </div>
-                    <div class="absolute bottom-10 left-0 lg:left-10 glass-panel p-3 rounded-xl border border-white/10 animate-bounce" style="animation-duration: 4s;">
-                        <i data-lucide="cloud" class="w-8 h-8 text-primary"></i>
-                    </div>
-                     <div class="absolute top-1/2 -left-4 lg:-left-12 glass-panel p-3 rounded-xl border border-white/10 animate-bounce" style="animation-duration: 3.5s;">
-                        <i data-lucide="database" class="w-8 h-8 text-primary"></i>
-                    </div>
-                    <div class="absolute -bottom-6 right-0 lg:-right-12 glass-panel px-4 py-3 rounded-xl border border-white/10 flex items-center space-x-3 z-30 shadow-xl">
-                        <div class="w-10 h-10 bg-red-600 rounded-lg flex items-center justify-center">
-                            <i data-lucide="award" class="text-white w-6 h-6"></i>
-                        </div>
-                        <div>
-                            <p class="text-white font-bold text-sm">RHCSA Certified</p>
-                            <p class="text-textSecondary text-xs">Red Hat System Administrator</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <section id="services-info" class="container mx-auto px-4 md:px-6 py-8 z-20 relative" data-aos="fade-up">
-            <div class="text-center mb-4">
-                <h4 class="text-primary font-semibold tracking-wider text-sm uppercase mb-2">Tech Stack</h4>
-            </div>
-            <div class="overflow-hidden w-full relative before:absolute before:left-0 before:top-0 before:z-10 before:h-full before:w-16 before:bg-gradient-to-r before:from-background before:to-transparent after:absolute after:right-0 after:top-0 after:z-10 after:h-full after:w-16 after:bg-gradient-to-l after:from-background after:to-transparent">
-                <div class="flex items-center animate-[marquee_45s_linear_infinite] hover:[animation-play-state:paused] w-max py-4">
-                    
-                <div class="flex items-center justify-center min-w-[60px] mx-4 md:mx-6 transition-transform hover:scale-110 cursor-pointer" title="Web3.js">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/web3js/web3js-plain.svg" alt="Web3.js" class="w-10 h-10 md:w-12 md:h-12 transition-all duration-300">
-                </div>
-                <div class="flex items-center justify-center min-w-[60px] mx-4 md:mx-6 transition-transform hover:scale-110 cursor-pointer" title="AWS">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" class="w-10 h-10 md:w-12 md:h-12 transition-all duration-300">
-                </div>
-                <div class="flex items-center justify-center min-w-[60px] mx-4 md:mx-6 transition-transform hover:scale-110 cursor-pointer" title="Arch Linux">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/archlinux/archlinux-original.svg" alt="Arch Linux" class="w-10 h-10 md:w-12 md:h-12 transition-all duration-300">
-                </div>
-                <div class="flex items-center justify-center min-w-[60px] mx-4 md:mx-6 transition-transform hover:scale-110 cursor-pointer" title="Bash">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg" alt="Bash" class="w-10 h-10 md:w-12 md:h-12 transition-all duration-300">
-                </div>
-                <div class="flex items-center justify-center min-w-[60px] mx-4 md:mx-6 transition-transform hover:scale-110 cursor-pointer" title="Bootstrap">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" class="w-10 h-10 md:w-12 md:h-12 transition-all duration-300">
-                </div>
-                <div class="flex items-center justify-center min-w-[60px] mx-4 md:mx-6 transition-transform hover:scale-110 cursor-pointer" title="Android Studio">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/androidstudio/androidstudio-original.svg" alt="Android Studio" class="w-10 h-10 md:w-12 md:h-12 transition-all duration-300">
-                </div>
-                <div class="flex items-center justify-center min-w-[60px] mx-4 md:mx-6 transition-transform hover:scale-110 cursor-pointer" title="Cloudflare">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cloudflare/cloudflare-original.svg" alt="Cloudflare" class="w-10 h-10 md:w-12 md:h-12 transition-all duration-300">
-                </div>
-                <div class="flex items-center justify-center min-w-[60px] mx-4 md:mx-6 transition-transform hover:scale-110 cursor-pointer" title="CodeIgniter">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/codeigniter/codeigniter-plain.svg" alt="CodeIgniter" class="w-10 h-10 md:w-12 md:h-12 transition-all duration-300">
-                </div>
-                <div class="flex items-center justify-center min-w-[60px] mx-4 md:mx-6 transition-transform hover:scale-110 cursor-pointer" title="Composer">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/composer/composer-original.svg" alt="Composer" class="w-10 h-10 md:w-12 md:h-12 transition-all duration-300">
-                </div>
-                <div class="flex items-center justify-center min-w-[60px] mx-4 md:mx-6 transition-transform hover:scale-110 cursor-pointer" title="Fedora">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fedora/fedora-original.svg" alt="Fedora" class="w-10 h-10 md:w-12 md:h-12 transition-all duration-300">
-                </div>
-                <div class="flex items-center justify-center min-w-[60px] mx-4 md:mx-6 transition-transform hover:scale-110 cursor-pointer" title="FileZilla">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/filezilla/filezilla-plain.svg" alt="FileZilla" class="w-10 h-10 md:w-12 md:h-12 transition-all duration-300">
-                </div>
-                <div class="flex items-center justify-center min-w-[60px] mx-4 md:mx-6 transition-transform hover:scale-110 cursor-pointer" title="Proxmox">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/proxmox/proxmox-plain-wordmark.svg" alt="Proxmox" class="w-10 h-10 md:w-12 md:h-12 transition-all duration-300">
-                </div>
-                <div class="flex items-center justify-center min-w-[60px] mx-4 md:mx-6 transition-transform hover:scale-110 cursor-pointer" title="Flutter">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" alt="Flutter" class="w-10 h-10 md:w-12 md:h-12 transition-all duration-300">
-                </div>
-                <div class="flex items-center justify-center min-w-[60px] mx-4 md:mx-6 transition-transform hover:scale-110 cursor-pointer" title="GitHub">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub" class="w-10 h-10 md:w-12 md:h-12 transition-all duration-300 filter invert opacity-90 hover:opacity-100">
-                </div>
-                <div class="flex items-center justify-center min-w-[60px] mx-4 md:mx-6 transition-transform hover:scale-110 cursor-pointer" title="Grafana">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/grafana/grafana-original.svg" alt="Grafana" class="w-10 h-10 md:w-12 md:h-12 transition-all duration-300">
-                </div>
-                <div class="flex items-center justify-center min-w-[60px] mx-4 md:mx-6 transition-transform hover:scale-110 cursor-pointer" title="JavaScript">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript" class="w-10 h-10 md:w-12 md:h-12 transition-all duration-300">
-                </div>
-                <div class="flex items-center justify-center min-w-[60px] mx-4 md:mx-6 transition-transform hover:scale-110 cursor-pointer" title="JSON">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/json/json-original.svg" alt="JSON" class="w-10 h-10 md:w-12 md:h-12 transition-all duration-300">
-                </div>
-                <div class="flex items-center justify-center min-w-[60px] mx-4 md:mx-6 transition-transform hover:scale-110 cursor-pointer" title="Kali Linux">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kalilinux/kalilinux-original.svg" alt="Kali Linux" class="w-10 h-10 md:w-12 md:h-12 transition-all duration-300">
-                </div>
-                <div class="flex items-center justify-center min-w-[60px] mx-4 md:mx-6 transition-transform hover:scale-110 cursor-pointer" title="Linux Mint">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linuxmint/linuxmint-original.svg" alt="Linux Mint" class="w-10 h-10 md:w-12 md:h-12 transition-all duration-300">
-                </div>
-                <div class="flex items-center justify-center min-w-[60px] mx-4 md:mx-6 transition-transform hover:scale-110 cursor-pointer" title="NPM">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" alt="NPM" class="w-10 h-10 md:w-12 md:h-12 transition-all duration-300">
-                </div>
-                <div class="flex items-center justify-center min-w-[60px] mx-4 md:mx-6 transition-transform hover:scale-110 cursor-pointer" title="PostgreSQL">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" class="w-10 h-10 md:w-12 md:h-12 transition-all duration-300">
-                </div>
-                <div class="flex items-center justify-center min-w-[60px] mx-4 md:mx-6 transition-transform hover:scale-110 cursor-pointer" title="Prometheus">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/prometheus/prometheus-original.svg" alt="Prometheus" class="w-10 h-10 md:w-12 md:h-12 transition-all duration-300">
-                </div>
-                <div class="flex items-center justify-center min-w-[60px] mx-4 md:mx-6 transition-transform hover:scale-110 cursor-pointer" title="PyTorch">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" alt="PyTorch" class="w-10 h-10 md:w-12 md:h-12 transition-all duration-300">
-                </div>
-                <div class="flex items-center justify-center min-w-[60px] mx-4 md:mx-6 transition-transform hover:scale-110 cursor-pointer" title="Red Hat">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redhat/redhat-original.svg" alt="Red Hat" class="w-10 h-10 md:w-12 md:h-12 transition-all duration-300">
-                </div>
-                <div class="flex items-center justify-center min-w-[60px] mx-4 md:mx-6 transition-transform hover:scale-110 cursor-pointer" title="Ubuntu">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ubuntu/ubuntu-original.svg" alt="Ubuntu" class="w-10 h-10 md:w-12 md:h-12 transition-all duration-300">
-                </div>
-                <div class="flex items-center justify-center min-w-[60px] mx-4 md:mx-6 transition-transform hover:scale-110 cursor-pointer" title="Vercel">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vercel/vercel-original.svg" alt="Vercel" class="w-10 h-10 md:w-12 md:h-12 transition-all duration-300 filter invert opacity-90 hover:opacity-100">
-                </div>
-                <div class="flex items-center justify-center min-w-[60px] mx-4 md:mx-6 transition-transform hover:scale-110 cursor-pointer" title="Vite.js">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" alt="Vite.js" class="w-10 h-10 md:w-12 md:h-12 transition-all duration-300">
-                </div>
-                <div class="flex items-center justify-center min-w-[60px] mx-4 md:mx-6 transition-transform hover:scale-110 cursor-pointer" title="VS Code">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="VS Code" class="w-10 h-10 md:w-12 md:h-12 transition-all duration-300">
-                </div>
-                    
-                <div class="flex items-center justify-center min-w-[60px] mx-4 md:mx-6 transition-transform hover:scale-110 cursor-pointer" title="Web3.js">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/web3js/web3js-plain.svg" alt="Web3.js" class="w-10 h-10 md:w-12 md:h-12 transition-all duration-300">
-                </div>
-                <div class="flex items-center justify-center min-w-[60px] mx-4 md:mx-6 transition-transform hover:scale-110 cursor-pointer" title="AWS">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" class="w-10 h-10 md:w-12 md:h-12 transition-all duration-300">
-                </div>
-                <div class="flex items-center justify-center min-w-[60px] mx-4 md:mx-6 transition-transform hover:scale-110 cursor-pointer" title="Arch Linux">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/archlinux/archlinux-original.svg" alt="Arch Linux" class="w-10 h-10 md:w-12 md:h-12 transition-all duration-300">
-                </div>
-                <div class="flex items-center justify-center min-w-[60px] mx-4 md:mx-6 transition-transform hover:scale-110 cursor-pointer" title="Bash">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg" alt="Bash" class="w-10 h-10 md:w-12 md:h-12 transition-all duration-300">
-                </div>
-                <div class="flex items-center justify-center min-w-[60px] mx-4 md:mx-6 transition-transform hover:scale-110 cursor-pointer" title="Bootstrap">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" class="w-10 h-10 md:w-12 md:h-12 transition-all duration-300">
-                </div>
-                <div class="flex items-center justify-center min-w-[60px] mx-4 md:mx-6 transition-transform hover:scale-110 cursor-pointer" title="Android Studio">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/androidstudio/androidstudio-original.svg" alt="Android Studio" class="w-10 h-10 md:w-12 md:h-12 transition-all duration-300">
-                </div>
-                <div class="flex items-center justify-center min-w-[60px] mx-4 md:mx-6 transition-transform hover:scale-110 cursor-pointer" title="Cloudflare">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cloudflare/cloudflare-original.svg" alt="Cloudflare" class="w-10 h-10 md:w-12 md:h-12 transition-all duration-300">
-                </div>
-                <div class="flex items-center justify-center min-w-[60px] mx-4 md:mx-6 transition-transform hover:scale-110 cursor-pointer" title="CodeIgniter">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/codeigniter/codeigniter-plain.svg" alt="CodeIgniter" class="w-10 h-10 md:w-12 md:h-12 transition-all duration-300">
-                </div>
-                <div class="flex items-center justify-center min-w-[60px] mx-4 md:mx-6 transition-transform hover:scale-110 cursor-pointer" title="Composer">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/composer/composer-original.svg" alt="Composer" class="w-10 h-10 md:w-12 md:h-12 transition-all duration-300">
-                </div>
-                <div class="flex items-center justify-center min-w-[60px] mx-4 md:mx-6 transition-transform hover:scale-110 cursor-pointer" title="Fedora">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fedora/fedora-original.svg" alt="Fedora" class="w-10 h-10 md:w-12 md:h-12 transition-all duration-300">
-                </div>
-                <div class="flex items-center justify-center min-w-[60px] mx-4 md:mx-6 transition-transform hover:scale-110 cursor-pointer" title="FileZilla">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/filezilla/filezilla-plain.svg" alt="FileZilla" class="w-10 h-10 md:w-12 md:h-12 transition-all duration-300">
-                </div>
-                <div class="flex items-center justify-center min-w-[60px] mx-4 md:mx-6 transition-transform hover:scale-110 cursor-pointer" title="Flask">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flask/flask-original.svg" alt="Flask" class="w-10 h-10 md:w-12 md:h-12 transition-all duration-300">
-                </div>
-                <div class="flex items-center justify-center min-w-[60px] mx-4 md:mx-6 transition-transform hover:scale-110 cursor-pointer" title="Flutter">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" alt="Flutter" class="w-10 h-10 md:w-12 md:h-12 transition-all duration-300">
-                </div>
-                <div class="flex items-center justify-center min-w-[60px] mx-4 md:mx-6 transition-transform hover:scale-110 cursor-pointer" title="GitHub">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub" class="w-10 h-10 md:w-12 md:h-12 transition-all duration-300 filter invert opacity-90 hover:opacity-100">
-                </div>
-                <div class="flex items-center justify-center min-w-[60px] mx-4 md:mx-6 transition-transform hover:scale-110 cursor-pointer" title="Grafana">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/grafana/grafana-original.svg" alt="Grafana" class="w-10 h-10 md:w-12 md:h-12 transition-all duration-300">
-                </div>
-                <div class="flex items-center justify-center min-w-[60px] mx-4 md:mx-6 transition-transform hover:scale-110 cursor-pointer" title="JavaScript">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript" class="w-10 h-10 md:w-12 md:h-12 transition-all duration-300">
-                </div>
-                <div class="flex items-center justify-center min-w-[60px] mx-4 md:mx-6 transition-transform hover:scale-110 cursor-pointer" title="JSON">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/json/json-original.svg" alt="JSON" class="w-10 h-10 md:w-12 md:h-12 transition-all duration-300">
-                </div>
-                <div class="flex items-center justify-center min-w-[60px] mx-4 md:mx-6 transition-transform hover:scale-110 cursor-pointer" title="Kali Linux">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kalilinux/kalilinux-original.svg" alt="Kali Linux" class="w-10 h-10 md:w-12 md:h-12 transition-all duration-300">
-                </div>
-                <div class="flex items-center justify-center min-w-[60px] mx-4 md:mx-6 transition-transform hover:scale-110 cursor-pointer" title="Linux Mint">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linuxmint/linuxmint-original.svg" alt="Linux Mint" class="w-10 h-10 md:w-12 md:h-12 transition-all duration-300">
-                </div>
-                <div class="flex items-center justify-center min-w-[60px] mx-4 md:mx-6 transition-transform hover:scale-110 cursor-pointer" title="NPM">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" alt="NPM" class="w-10 h-10 md:w-12 md:h-12 transition-all duration-300">
-                </div>
-                <div class="flex items-center justify-center min-w-[60px] mx-4 md:mx-6 transition-transform hover:scale-110 cursor-pointer" title="PostgreSQL">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" class="w-10 h-10 md:w-12 md:h-12 transition-all duration-300">
-                </div>
-                <div class="flex items-center justify-center min-w-[60px] mx-4 md:mx-6 transition-transform hover:scale-110 cursor-pointer" title="Prometheus">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/prometheus/prometheus-original.svg" alt="Prometheus" class="w-10 h-10 md:w-12 md:h-12 transition-all duration-300">
-                </div>
-                <div class="flex items-center justify-center min-w-[60px] mx-4 md:mx-6 transition-transform hover:scale-110 cursor-pointer" title="PyTorch">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" alt="PyTorch" class="w-10 h-10 md:w-12 md:h-12 transition-all duration-300">
-                </div>
-                <div class="flex items-center justify-center min-w-[60px] mx-4 md:mx-6 transition-transform hover:scale-110 cursor-pointer" title="Red Hat">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redhat/redhat-original.svg" alt="Red Hat" class="w-10 h-10 md:w-12 md:h-12 transition-all duration-300">
-                </div>
-                <div class="flex items-center justify-center min-w-[60px] mx-4 md:mx-6 transition-transform hover:scale-110 cursor-pointer" title="Three.js">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/threejs/threejs-original.svg" alt="Three.js" class="w-10 h-10 md:w-12 md:h-12 transition-all duration-300">
-                </div>
-                <div class="flex items-center justify-center min-w-[60px] mx-4 md:mx-6 transition-transform hover:scale-110 cursor-pointer" title="Vercel">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vercel/vercel-original.svg" alt="Vercel" class="w-10 h-10 md:w-12 md:h-12 transition-all duration-300 filter invert opacity-90 hover:opacity-100">
-                </div>
-                <div class="flex items-center justify-center min-w-[60px] mx-4 md:mx-6 transition-transform hover:scale-110 cursor-pointer" title="Vite.js">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" alt="Vite.js" class="w-10 h-10 md:w-12 md:h-12 transition-all duration-300">
-                </div>
-                <div class="flex items-center justify-center min-w-[60px] mx-4 md:mx-6 transition-transform hover:scale-110 cursor-pointer" title="VS Code">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="VS Code" class="w-10 h-10 md:w-12 md:h-12 transition-all duration-300">
-                </div>
-                </div>
-            </div>
+
+<body
+  class="bg-cream-50 text-ink-900 font-sans antialiased selection:bg-brand-500 selection:text-ink-900 overflow-x-hidden pb-24 md:pb-0">
+
+  <!-- ==================== DESKTOP & MOBILE TOP NAVBAR ==================== -->
+  <div id="header-placeholder"></div>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section id="home"
+    class="relative bg-gradient-to-b from-cream-100 via-cream-100/70 to-cream-50 pt-8 pb-16 sm:pt-12 sm:pb-20 lg:pt-16 lg:pb-24 overflow-hidden">
+    <!-- Subtle decorative radial amber glow -->
+    <div class="pointer-events-none absolute -top-24 -right-24 w-96 h-96 bg-brand-400/20 rounded-full blur-3xl"></div>
+    <div class="pointer-events-none absolute bottom-0 -left-24 w-72 h-72 bg-brand-500/10 rounded-full blur-3xl"></div>
+
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
+
+        <!-- Left Column: Intro Text & CTAs -->
+        <div class="lg:col-span-7 space-y-6 text-left">
+          <!-- Pill Badge -->
 
 
-        </section>
-           
-        <section id="about" class="container mx-auto px-4 md:px-6 py-12 md:py-16 lg:py-20" data-aos="fade-up">
-            <div class="flex flex-col-reverse lg:flex-row items-center gap-8 md:gap-12">
-                <div class="w-full lg:w-1/2 space-y-6">
-                    <div>
-                        <h4 class="text-primary font-semibold tracking-wider text-sm uppercase mb-2">Tentang Saya</h4>
-                        <h2 class="text-3xl md:text-4xl font-bold text-white">Lebih Dekat Dengan Saya</h2>
-                    </div>
-                    <p class="text-textSecondary leading-relaxed">
-                        Saya adalah seorang System Administrator bersertifikat RHCSA dan Full-Stack Developer dengan pengalaman dalam membangun sistem yang scalable, aman, dan efisien. Saya memiliki passion dalam dunia Web3 dan terus belajar teknologi baru untuk menciptakan solusi inovatif.
-                    </p>
-                    <div class="grid grid-cols-2 md:grid-cols-4 gap-6 pt-4 border-b border-white/10 pb-8">
-                        <div>
-                            <h3 class="text-2xl md:text-3xl font-bold text-white mb-1">5+</h3>
-                            <p class="text-sm text-textSecondary">Tahun<br>Pengalaman</p>
-                        </div>
-                        <div>
-                            <h3 class="text-2xl md:text-3xl font-bold text-white mb-1">50+</h3>
-                            <p class="text-sm text-textSecondary">Proyek<br>Selesai</p>
-                        </div>
-                        <div>
-                            <h3 class="text-2xl md:text-3xl font-bold text-white mb-1">20+</h3>
-                            <p class="text-sm text-textSecondary">Klien<br>Happy</p>
-                        </div>
-                        <div>
-                            <h3 class="text-2xl md:text-3xl font-bold text-white mb-1">100%</h3>
-                            <p class="text-sm text-textSecondary">Komitmen<br>Kualitas</p>
-                        </div>
-                    </div>
-                    <div class="pt-4">
-                        <a href="/tentang" class="inline-flex items-center space-x-2 bg-primary hover:bg-primaryHover text-white px-4 md:px-6 py-3 rounded-lg font-medium transition-colors shadow-lg shadow-primary/25">
-                            <span>Selengkapnya Tentang Saya</span>
-                            <i data-lucide="download" class="w-4 h-4"></i>
-                        </a>
-                    </div>
-                </div>
-                <div class="w-full lg:w-1/2 flex justify-center">
-                    <div class="relative rounded-2xl overflow-hidden border border-white/10 group w-[85%] sm:w-3/4 md:w-full max-w-sm lg:max-w-none">
-                        <img src="/assets/img/home.png" alt="Coding Setup" class="w-full h-auto object-cover transition-transform duration-500 group-hover:scale-105">
-                        <div class="absolute inset-0 bg-gradient-to-t from-[#0B0A10] via-transparent to-transparent opacity-80"></div>
-                    </div>
-                </div>
-            </div>
-        </section>
+          <!-- Display Heading -->
+          <div class="space-y-2">
+            <h1
+              class="font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl tracking-tight leading-tight text-ink-900">
+              Acep <span class="text-brand-500">Triana</span>
+            </h1>
+            <p class="font-display font-bold text-lg sm:text-xl lg:text-2xl text-ink-900">
+              System Administrator &amp; Full-Stack Web3 Developer
+            </p>
+          </div>
 
-        <!-- What I Do Section -->
-        <section id="services" class="container mx-auto px-4 md:px-6 py-12 md:py-16" data-aos="fade-up">
-            <div class="mb-12 text-center">
-                <h4 class="text-primary font-semibold tracking-wider text-sm uppercase mb-2">Layanan Khusus</h4>
-                <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Apa Yang Saya Lakukan</h2>
-                <a href="/tentang" class="inline-flex items-center gap-2 text-primary hover:text-white transition-colors font-medium">Lihat Detail <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
-            </div>
-            
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                <!-- Service 1 -->
-                <div class="glass-panel p-8 rounded-2xl border border-white/10 hover:border-primary/50 hover:-translate-y-2 transition-all duration-300 group shadow-black/20 hover:shadow-primary/20 hover:shadow-[0_10px_30px_-10px_rgba(139,92,246,0.5)]">
-                    <div class="w-14 h-14 bg-surface2 rounded-xl flex items-center justify-center mb-6 group-hover:bg-primary/20 transition-colors border border-white/5 relative overflow-hidden">
-                        <div class="absolute inset-0 bg-primary/10 opacity-0 group-hover:opacity-100 transition-opacity"></div>
-                        <i data-lucide="shield-check" class="w-7 h-7 text-primary relative z-10"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-3">Server Security & Opt</h3>
-                    <p class="text-sm text-textSecondary leading-relaxed">
-                        Mengelola, mengamankan, dan mengoptimalkan infrastruktur server Linux. Memastikan <span class="text-white font-semibold">uptime</span> tinggi dan perlindungan data yang kuat.
-                    </p>
-                </div>
-                
-                <!-- Service 2 -->
-                <div class="glass-panel p-8 rounded-2xl border border-white/10 hover:border-primary/50 hover:-translate-y-2 transition-all duration-300 group shadow-black/20 hover:shadow-primary/20 hover:shadow-[0_10px_30px_-10px_rgba(139,92,246,0.5)]">
-                    <div class="w-14 h-14 bg-surface2 rounded-xl flex items-center justify-center mb-6 group-hover:bg-primary/20 transition-colors border border-white/5 relative overflow-hidden">
-                        <div class="absolute inset-0 bg-primary/10 opacity-0 group-hover:opacity-100 transition-opacity"></div>
-                        <i data-lucide="hexagon" class="w-7 h-7 text-primary relative z-10"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-3">Web3 & Smart Contracts</h3>
-                    <p class="text-sm text-textSecondary leading-relaxed">
-                        Pengembangan solusi desentralisasi, penulisan <span class="text-white font-semibold">smart contract</span>, dan integrasi dApps yang aman di jaringan blockchain modern.
-                    </p>
-                </div>
-                
-                <!-- Service 3 -->
-                <div class="glass-panel p-8 rounded-2xl border border-white/10 hover:border-primary/50 hover:-translate-y-2 transition-all duration-300 group shadow-black/20 hover:shadow-primary/20 hover:shadow-[0_10px_30px_-10px_rgba(139,92,246,0.5)]">
-                    <div class="w-14 h-14 bg-surface2 rounded-xl flex items-center justify-center mb-6 group-hover:bg-primary/20 transition-colors border border-white/5 relative overflow-hidden">
-                        <div class="absolute inset-0 bg-primary/10 opacity-0 group-hover:opacity-100 transition-opacity"></div>
-                        <i data-lucide="bot" class="w-7 h-7 text-primary relative z-10"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-white mb-3">Crypto Bot Infrastructure</h3>
-                    <p class="text-sm text-textSecondary leading-relaxed">
-                        Merancang ekosistem <span class="text-white font-semibold">server</span> berkecepatan tinggi khusus bot <span class="text-white font-semibold">trading crypto</span>, memastikan latensi sangat rendah dan sistem andal 24/7.
-                    </p>
-                </div>
-            </div>
-            
-        </section>
-  <section id="skills" class="container mx-auto px-4 md:px-6 py-12 md:py-16 lg:py-20" data-aos="fade-up">
-            <div class="mb-10 text-center">
-                <h4 class="text-primary font-semibold tracking-wider text-sm uppercase mb-2">Keahlian Saya</h4>
-                <h2 class="text-3xl md:text-4xl font-bold text-white">Teknologi & Tools</h2>
-            </div>
-            
-            <div class="glass-panel rounded-2xl p-6 md:p-8 border border-white/10 max-w-4xl mx-auto">
-                <div class="space-y-6">
-                    
-                    <!-- Skill 1 -->
-                    <div>
-                        <div class="flex justify-between items-end mb-2">
-                            <span class="text-white font-medium flex items-center gap-2"><i data-lucide="server" class="w-4 h-4 text-primary"></i> System Administration</span>
-                            <span class="text-primary text-sm font-mono font-bold">95%</span>
-                        </div>
-                        <div class="w-full bg-surface2 rounded-full border border-white/10" style="height: 8px;">
-                            <div class="rounded-full shadow-[0_0_15px_rgba(139,92,246,0.8)]" style="width: 95%; height: 100%; background-color: #8b5cf6;"></div>
-                        </div>
-                    </div>
+          <!-- Bio Description (from aceptriana.my.id) -->
+          <p class="text-ink-600 text-base sm:text-lg leading-relaxed max-w-xl">
+            System Administrator bersertifikat <strong class="text-ink-900 font-semibold">RHCSA</strong> dan <strong
+              class="text-ink-900 font-semibold">Full-Stack Developer</strong> yang berfokus pada infrastruktur server
+            Linux, pengembangan <strong class="text-ink-900 font-semibold">Web3 &amp; DApps</strong>, UI/UX modern, dan
+            sistem berperforma tinggi.
+          </p>
 
-                    <!-- Skill 2 -->
-                    <div>
-                        <div class="flex justify-between items-end mb-2">
-                            <span class="text-white font-medium flex items-center gap-2"><i data-lucide="monitor" class="w-4 h-4 text-primary"></i> Full-Stack Web Dev</span>
-                            <span class="text-primary text-sm font-mono font-bold">90%</span>
-                        </div>
-                        <div class="w-full bg-surface2 rounded-full border border-white/10" style="height: 8px;">
-                            <div class="rounded-full shadow-[0_0_15px_rgba(139,92,246,0.8)]" style="width: 90%; height: 100%; background-color: #8b5cf6;"></div>
-                        </div>
-                    </div>
+          <!-- Action Buttons -->
+          <div class="flex flex-wrap items-center gap-3.5 pt-1">
+            <a href="#contact"
+              class="inline-flex items-center justify-center gap-2.5 bg-brand-500 hover:bg-brand-400 text-ink-900 font-bold text-sm sm:text-base px-6 py-3.5 rounded-full shadow-glow hover:-translate-y-0.5 transition-all">
+              <i class="fa-solid fa-paper-plane text-sm"></i>
+              <span>Contact Me</span>
+            </a>
+            <a href="#projects"
+              class="inline-flex items-center justify-center gap-2.5 bg-white hover:bg-cream-100 text-ink-900 border border-ink-900/20 font-semibold text-sm sm:text-base px-6 py-3.5 rounded-full shadow-sm hover:-translate-y-0.5 transition-all">
+              <i class="fa-solid fa-arrow-down text-xs"></i>
+              <span>Lihat Portofolio</span>
+            </a>
+          </div>
 
-                    <!-- Skill 3 -->
-                    <div>
-                        <div class="flex justify-between items-end mb-2">
-                            <span class="text-white font-medium flex items-center gap-2"><i data-lucide="hexagon" class="w-4 h-4 text-primary"></i> Web3 & Smart Contracts</span>
-                            <span class="text-primary text-sm font-mono font-bold">85%</span>
-                        </div>
-                        <div class="w-full bg-surface2 rounded-full border border-white/10" style="height: 8px;">
-                            <div class="rounded-full shadow-[0_0_15px_rgba(139,92,246,0.8)]" style="width: 85%; height: 100%; background-color: #8b5cf6;"></div>
-                        </div>
-                    </div>
+          <!-- Social Media Icons Row -->
+          <div class="flex items-center gap-3 pt-2">
+            <a href="https://github.com/aceptriana" target="_blank" rel="noopener noreferrer"
+              aria-label="GitHub Acep Triana"
+              class="w-11 h-11 rounded-full bg-white border border-neutral-200/80 shadow-sm flex items-center justify-center text-ink-900 hover:bg-ink-900 hover:text-brand-400 hover:-translate-y-0.5 transition-all">
+              <i class="fa-brands fa-github text-lg"></i>
+            </a>
+            <a href="https://www.aceptriana.my.id" target="_blank" rel="noopener noreferrer"
+              aria-label="Website Acep Triana"
+              class="w-11 h-11 rounded-full bg-white border border-neutral-200/80 shadow-sm flex items-center justify-center text-ink-900 hover:bg-ink-900 hover:text-brand-400 hover:-translate-y-0.5 transition-all">
+              <i class="fa-solid fa-globe text-lg"></i>
+            </a>
+            <button onclick="copyEmail()" aria-label="Salin Email Acep Triana" title="Salin aceptriana.id@proton.me"
+              class="w-11 h-11 rounded-full bg-white border border-neutral-200/80 shadow-sm flex items-center justify-center text-ink-900 hover:bg-ink-900 hover:text-brand-400 hover:-translate-y-0.5 transition-all cursor-pointer">
+              <i class="fa-solid fa-envelope text-lg"></i>
+            </button>
+            <a href="#contact" aria-label="Kirim Pesan"
+              class="w-11 h-11 rounded-full bg-white border border-neutral-200/80 shadow-sm flex items-center justify-center text-ink-900 hover:bg-ink-900 hover:text-brand-400 hover:-translate-y-0.5 transition-all">
+              <i class="fa-solid fa-paper-plane text-base"></i>
+            </a>
 
-                    <!-- Skill 4 -->
-                    <div>
-                        <div class="flex justify-between items-end mb-2">
-                            <span class="text-white font-medium flex items-center gap-2"><i data-lucide="settings" class="w-4 h-4 text-primary"></i> Cloud & DevOps</span>
-                            <span class="text-primary text-sm font-mono font-bold">80%</span>
-                        </div>
-                        <div class="w-full bg-surface2 rounded-full border border-white/10" style="height: 8px;">
-                            <div class="rounded-full shadow-[0_0_15px_rgba(139,92,246,0.8)]" style="width: 80%; height: 100%; background-color: #8b5cf6;"></div>
-                        </div>
-                    </div>
+          </div>
+        </div>
 
+        <!-- Right Column: Illustrated 3D-Style Avatar & Organic Amber Blob (Matches Mockup) -->
+        <div class="lg:col-span-5 relative flex justify-center items-center pt-4 lg:pt-0">
+          <div class="relative w-full max-w-sm sm:max-w-md aspect-square flex items-center justify-center">
+
+            <!-- Organic Golden Yellow Blob SVG Behind Avatar -->
+            <svg viewBox="0 0 400 400" class="absolute inset-0 w-full h-full drop-shadow-sm" aria-hidden="true">
+              <path fill="#FFB000"
+                d="M321.5,268.2C289.2,324.4,218.5,358.1,150.7,345.4C82.9,332.7,18,273.6,12.7,204.3C7.4,135,61.6,55.5,131.6,34.4C201.6,13.3,287.4,50.5,329.5,113.7C371.6,176.9,353.8,212,321.5,268.2Z" />
+              <!-- Spark Accent Lines (Matches Mockup) -->
+              <rect x="42" y="75" width="10" height="28" rx="5" transform="rotate(-35 42 75)" fill="#FFB000" />
+              <rect x="26" y="102" width="10" height="20" rx="5" transform="rotate(-65 26 102)" fill="#FFC226" />
+            </svg>
+
+            <!-- Floating Dark 3D Code Icon Badge (Top Right) -->
+            <div
+              class="animate-float-slow absolute top-6 right-2 sm:right-4 z-20 w-16 h-16 sm:w-18 sm:h-18 rounded-2xl bg-ink-900 border-2 border-ink-800 shadow-xl flex items-center justify-center rotate-12">
+              <span class="font-mono font-extrabold text-brand-500 text-xl sm:text-2xl">&lt;/&gt;</span>
+            </div>
+
+            <!-- Floating White Badge: RHCSA Certified (Top Left) -->
+            <div
+              class="animate-float-reverse absolute top-14 -left-1 sm:left-0 z-20 bg-white border border-amber-100 rounded-2xl px-3.5 py-2.5 shadow-lg -rotate-6 flex items-center gap-2">
+              <div class="w-8 h-8 rounded-xl bg-red-50 flex items-center justify-center text-red-600">
+                <i class="fa-brands fa-redhat text-lg"></i>
+              </div>
+              <div class="leading-tight">
+                <p class="text-[11px] font-bold text-ink-900">RHCSA</p>
+                <p class="text-[10px] text-ink-600 font-medium">Certified Admin</p>
+              </div>
+            </div>
+
+            <!-- Custom High-Craft SVG Developer Mascot Avatar (Hoodie with 'A' logo like Mockup) -->
+            <div class="relative z-10 w-64 h-64 sm:w-76 sm:h-76 flex items-end justify-center">
+              <img src="/assets/img/about.jfif" alt="Acep Triana"
+                class="w-full h-full object-contain drop-shadow-xl rounded-2xl" />
+            </div>
+
+            <!-- Mini Terminal Card (Nod to aceptriana.my.id hero terminal) -->
+            <div
+              class="absolute -bottom-2 left-1/2 -translate-x-1/2 w-[92%] sm:w-[88%] z-20 bg-ink-900/95 backdrop-blur text-white rounded-2xl p-3.5 shadow-xl border border-white/10">
+              <div class="flex items-center justify-between mb-1.5">
+                <div class="flex items-center gap-1.5">
+                  <span class="w-2.5 h-2.5 rounded-full bg-rose-500"></span>
+                  <span class="w-2.5 h-2.5 rounded-full bg-amber-400"></span>
+                  <span class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span>
                 </div>
+                <span class="font-mono text-[10px] text-neutral-400">guest@acep-server:~</span>
+              </div>
+              <p class="font-mono text-xs text-neutral-200 truncate">
+                <span class="text-brand-400">âžœ ~ $</span> sys-scan --target acep
+                <span class="text-emerald-400 ml-1">[Access Granted]</span>
+              </p>
             </div>
-        </section>
 
-        <section id="latest-articles" class="container mx-auto px-4 md:px-6 py-12 md:py-16 lg:py-20" data-aos="fade-up">
-            <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-10 gap-4">
-                <div>
-                    <h4 class="text-primary font-semibold tracking-wider text-sm uppercase mb-2">Artikel Terkini</h4>
-                    <h2 class="text-3xl md:text-4xl font-bold text-white">Artikel</h2>
-                </div>
-                <a href="/artikel" class="inline-flex items-center space-x-2 text-textSecondary hover:text-white transition-colors glass-panel px-4 py-2 rounded-lg border border-white/10">
-                    <span class="text-sm">Lihat Semua Artikel</span>
-                    <i data-lucide="arrow-right" class="w-4 h-4"></i>
-                </a>
-            </div>
-            <div id="home-api-alert" class="hidden max-w-2xl mx-auto mb-12 glass-panel border border-yellow-500/50 p-6 rounded-2xl">
-                <div class="flex items-start space-x-4">
-                    <i data-lucide="alert-triangle" class="w-6 h-6 text-yellow-500 shrink-0 mt-1"></i>
-                    <div>
-                        <h3 class="text-yellow-500 font-bold mb-2">Blogger API Belum Dikonfigurasi</h3>
-                        <p class="text-textSecondary text-sm">Silakan masukkan <strong>BLOG_ID</strong> dan <strong>API_KEY</strong> di file <code>blogger.js</code>.</p>
-                    </div>
-                </div>
-            </div>
-            <div id="home-blog-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            </div>
-            <div id="home-blog-loading" class="flex justify-center items-center py-12 hidden">
-                <i data-lucide="loader-2" class="w-8 h-8 text-primary animate-spin"></i>
-            </div>
-            <div class="mt-8 flex justify-center md:hidden">
-                <a href="/artikel" class="flex items-center space-x-2 text-textSecondary hover:text-white transition-colors glass-panel px-4 py-2 rounded-lg border border-white/10">
-                    <span class="text-sm">Lihat Semua Artikel</span>
-                    <i data-lucide="arrow-right" class="w-4 h-4"></i>
-                </a>
-            </div>
-        </section>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-        <!-- Crypto News Section -->
-        <section id="crypto-news" class="container mx-auto px-4 md:px-6 py-12 md:py-16" data-aos="fade-up">
-            <div class="mb-10 text-center">
-                <h4 class="text-primary font-semibold tracking-wider text-sm uppercase mb-2">Web3 & Market</h4>
-                <h2 class="text-3xl md:text-4xl font-bold text-white">Berita Pasar Kripto</h2>
-            </div>
-            <div class="glass-panel p-2 md:p-6 rounded-2xl border border-white/10 overflow-hidden">
-                <!-- TradingView Widget BEGIN -->
-                <div class="tradingview-widget-container">
-                  <div class="tradingview-widget-container__widget"></div>
-                  <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-timeline.js" async>
-                  {
-                  "feedMode": "all_symbols",
-                  "isTransparent": true,
-                  "displayMode": "regular",
-                  "width": "100%",
-                  "height": 500,
-                  "colorTheme": "dark",
-                  "locale": "id"
-                }
-                  </script>
-                </div>
-                <!-- TradingView Widget END -->
-            </div>
-        </section>
+  <!-- ==================== ABOUT ME SECTION ==================== -->
+  <section id="about" class="py-16 sm:py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
 
-        <!-- Crypto Prices Section -->
-        <section id="crypto-prices" class="container mx-auto px-4 md:px-6 py-12 md:py-16" data-aos="fade-up">
-            <div class="mb-10 text-center">
-                <h4 class="text-primary font-semibold tracking-wider text-sm uppercase mb-2">Live Tracker</h4>
-                <h2 class="text-3xl md:text-4xl font-bold text-white">Harga Crypto Terkini</h2>
-            </div>
-            <div class="glass-panel p-2 md:p-6 rounded-2xl border border-white/10 overflow-hidden">
-                <!-- TradingView Widget BEGIN -->
-                <div class="tradingview-widget-container">
-                  <div class="tradingview-widget-container__widget"></div>
-                  <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-screener.js" async>
-                  {
-                  "width": "100%",
-                  "height": 500,
-                  "defaultColumn": "overview",
-                  "screener_type": "crypto_mkt",
-                  "displayCurrency": "USD",
-                  "colorTheme": "dark",
-                  "locale": "id",
-                  "isTransparent": true
-                }
-                  </script>
-                </div>
-                <!-- TradingView Widget END -->
-            </div>
-        </section>
-        <section class="container mx-auto px-4 md:px-6 py-12 md:py-16 lg:py-20" data-aos="fade-up">
-            <div class="glass-panel rounded-3xl p-8 md:p-12 flex flex-col md:flex-row items-center justify-between gap-8 relative overflow-hidden">
-                <div class="absolute top-0 right-0 w-64 h-64 bg-primary/10 rounded-full filter blur-3xl -mr-20 -mt-20"></div>
-                <div class="z-10 text-center md:text-left">
-                    <h2 class="text-2xl md:text-3xl font-bold text-white mb-2">Punya Proyek Menarik?</h2>
-                    <p class="text-textSecondary">Mari bekerja sama dan wujudkan ide Anda menjadi solusi digital yang nyata.</p>
-                </div>
-                <div class="z-10">
-                    <a href="mailto:aceptriana.id@proton.me" class="flex items-center space-x-2 bg-primary hover:bg-primaryHover text-white px-8 py-4 rounded-xl font-medium transition-colors shadow-lg shadow-primary/25 whitespace-nowrap">
-                        <i data-lucide="send" class="w-5 h-5"></i>
-                        <span>Hubungi Saya Sekarang</span>
-                    </a>
-                </div>
-            </div>
-        </section>
-    </main>
-    <div id="footer-placeholder"></div>
-    <script src="/layout/load.js"></script>
-    <script src="/assets/js/blogger.js"></script>
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            loadBloggerPosts({
-                gridId: 'home-blog-grid',
-                alertId: 'home-api-alert',
-                loadingId: 'home-blog-loading',
-                maxResults: 3
-            });
-        });
-    </script>
-    <script>
-        document.addEventListener("DOMContentLoaded", () => {
-            setTimeout(async () => {
-                const twElement = document.getElementById('typewriter');
-                const outElement = document.getElementById('terminal-output');
-                const actions = document.getElementById('terminal-actions');
-                
-                if (!twElement) return;
+        <!-- Left: Bio & Quick Stats -->
+        <div class="lg:col-span-7 space-y-5">
+          <div>
+            <div class="w-12 h-1.5 bg-brand-500 rounded-full mb-3"></div>
+            <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-ink-900">About Me</h2>
+          </div>
 
-                const command = "sys-scan --target me";
-                let ip = "192.168.1.xxx";
-                let loc = "Unknown Location";
-                
-                // Fetch IP Data
-                try {
-                    const res = await fetch('https://ipapi.co/json/');
-                    if (res.ok) {
-                        const data = await res.json();
-                        ip = data.ip || ip;
-                        loc = `${data.city || 'Unknown'}, ${data.country || 'Unknown'}`;
-                    }
-                } catch (e) {
-                    console.log("IP scan blocked or failed, using fallback.");
-                }
+          <p class="text-ink-600 text-base leading-relaxed">
+            Halo! Saya <strong class="text-ink-900">Acep Triana</strong>, seorang System Administrator bersertifikat
+            <strong class="text-ink-900">RHCSA</strong> dan Full-Stack Developer dengan pengalaman dalam membangun
+            sistem yang scalable, aman, dan efisien.
+          </p>
+          <p class="text-ink-600 text-base leading-relaxed">
+            Dengan perpaduan keahlian di bidang infrastruktur server Linux dan pengembangan perangkat lunak modern, saya
+            menjembatani celah antara <em>operations</em> dan <em>development</em>â€”mulai dari arsitektur server,
+            aplikasi web enterprise, hingga smart contract &amp; DApps di ekosistem Web3.
+          </p>
 
-                const output = `[+] Scanning connection...\n[+] IP Address: ${ip}\n[+] Location: ${loc}\n[+] Access Granted.`;
-                
-                let i = 0;
-                setTimeout(() => {
-                    const interval = setInterval(() => {
-                        twElement.textContent += command.charAt(i);
-                        i++;
-                        if (i >= command.length) {
-                            clearInterval(interval);
-                            setTimeout(() => {
-                                outElement.textContent = output;
-                                outElement.classList.remove('hidden');
-                                if(actions) {
-                                    actions.classList.remove('hidden');
-                                    setTimeout(() => {
-                                        actions.classList.remove('opacity-0');
-                                    }, 50);
-                                }
-                            }, 400);
-                        }
-                    }, 100);
-                }, 1000);
-            }, 500); // slight delay to ensure terminal exists
-        });
-    </script>
+          <!-- Real Stats from aceptriana.my.id -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2">
+            <div class="bg-cream-100/80 border border-amber-100 rounded-2xl p-4 text-center">
+              <p class="font-display font-extrabold text-2xl text-ink-900">5+</p>
+              <p class="text-xs font-medium text-ink-600 mt-0.5">Tahun Pengalaman</p>
+            </div>
+            <div class="bg-cream-100/80 border border-amber-100 rounded-2xl p-4 text-center">
+              <p class="font-display font-extrabold text-2xl text-brand-600">50+</p>
+              <p class="text-xs font-medium text-ink-600 mt-0.5">Proyek Selesai</p>
+            </div>
+            <div class="bg-cream-100/80 border border-amber-100 rounded-2xl p-4 text-center">
+              <p class="font-display font-extrabold text-2xl text-ink-900">20+</p>
+              <p class="text-xs font-medium text-ink-600 mt-0.5">Klien Happy</p>
+            </div>
+            <div class="bg-cream-100/80 border border-amber-100 rounded-2xl p-4 text-center">
+              <p class="font-display font-extrabold text-2xl text-brand-600">100%</p>
+              <p class="text-xs font-medium text-ink-600 mt-0.5">Komitmen Kualitas</p>
+            </div>
+          </div>
+
+          <div class="pt-2">
+            <a href="#experience"
+              class="inline-flex items-center gap-2 bg-brand-500 hover:bg-brand-400 text-ink-900 font-bold text-sm px-6 py-3 rounded-full shadow-glow hover:-translate-y-0.5 transition-all">
+              <span>Selengkapnya</span>
+              <i class="fa-solid fa-arrow-right text-xs"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: Warm Beige Highlight Card (Matches Mockup Right Card) -->
+        <div class="lg:col-span-5">
+          <div class="bg-cream-100 border border-amber-200/60 rounded-3xl p-6 sm:p-8 shadow-card space-y-4">
+            <div class="flex items-center gap-4 bg-white/80 rounded-2xl p-3.5 border border-amber-100/80">
+              <div
+                class="w-11 h-11 rounded-full bg-brand-500 text-white flex items-center justify-center shrink-0 shadow-sm">
+                <i class="fa-solid fa-code text-base"></i>
+              </div>
+              <div>
+                <h3 class="font-bold text-ink-900 text-sm sm:text-base">Full Stack Developer</h3>
+                <p class="text-xs text-ink-600">React, Next.js, Node.js, PHP, CodeIgniter &amp; Flutter</p>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-4 bg-white/80 rounded-2xl p-3.5 border border-amber-100/80">
+              <div
+                class="w-11 h-11 rounded-full bg-brand-500 text-white flex items-center justify-center shrink-0 shadow-sm">
+                <i class="fa-brands fa-redhat text-lg"></i>
+              </div>
+              <div>
+                <h3 class="font-bold text-ink-900 text-sm sm:text-base">RHCSA System Administrator</h3>
+                <p class="text-xs text-ink-600">Red Hat Enterprise Linux, Proxmox, Ansible &amp; Security</p>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-4 bg-white/80 rounded-2xl p-3.5 border border-amber-100/80">
+              <div
+                class="w-11 h-11 rounded-full bg-brand-500 text-white flex items-center justify-center shrink-0 shadow-sm">
+                <i class="fa-brands fa-ethereum text-lg"></i>
+              </div>
+              <div>
+                <h3 class="font-bold text-ink-900 text-sm sm:text-base">Web3 &amp; Smart Contracts</h3>
+                <p class="text-xs text-ink-600">Solidity, Web3.js, Ethers.js, Hardhat &amp; DeFi DApps</p>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-4 bg-white/80 rounded-2xl p-3.5 border border-amber-100/80">
+              <div
+                class="w-11 h-11 rounded-full bg-brand-500 text-white flex items-center justify-center shrink-0 shadow-sm">
+                <i class="fa-solid fa-robot text-base"></i>
+              </div>
+              <div>
+                <h3 class="font-bold text-ink-900 text-sm sm:text-base">Problem Solver &amp; Automation</h3>
+                <p class="text-xs text-ink-600">Crypto Bot Infrastructure, MQL5 &amp; Cloud DevOps</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SERVICES SECTION (From aceptriana.my.id) ==================== -->
+  <section id="services" class="py-14 bg-cream-50 border-y border-amber-100/70">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+        <div>
+          <div class="w-12 h-1.5 bg-brand-500 rounded-full mb-3"></div>
+          <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-ink-900">Layanan Khusus</h2>
+          <p class="text-ink-600 text-sm sm:text-base mt-1">Solusi teknis yang saya bangun untuk bisnis &amp; proyek
+            digital Anda:</p>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+        <!-- Service 1 -->
+        <div
+          class="bg-white rounded-3xl p-6 border border-amber-100/80 shadow-card hover:-translate-y-1 transition-all">
+          <div class="w-12 h-12 rounded-2xl bg-cream-100 text-brand-600 flex items-center justify-center mb-4">
+            <i class="fa-solid fa-shield-halved text-xl"></i>
+          </div>
+          <h3 class="font-display font-bold text-lg text-ink-900 mb-2">Server Security &amp; Opt</h3>
+          <p class="text-sm text-ink-600 leading-relaxed">
+            Mengelola, mengamankan, dan mengoptimalkan infrastruktur server Linux (RHEL, Ubuntu, Proxmox) untuk
+            memastikan uptime tinggi dan perlindungan data yang kuat.
+          </p>
+        </div>
+
+        <!-- Service 2 -->
+        <div
+          class="bg-white rounded-3xl p-6 border border-amber-100/80 shadow-card hover:-translate-y-1 transition-all">
+          <div class="w-12 h-12 rounded-2xl bg-cream-100 text-brand-600 flex items-center justify-center mb-4">
+            <i class="fa-solid fa-cubes text-xl"></i>
+          </div>
+          <h3 class="font-display font-bold text-lg text-ink-900 mb-2">Web3 &amp; Smart Contracts</h3>
+          <p class="text-sm text-ink-600 leading-relaxed">
+            Pengembangan solusi terdesentralisasi, penulisan smart contract Solidity, integrasi DeFi, Launchpad, dan NFT
+            Marketplace yang aman di jaringan blockchain modern.
+          </p>
+        </div>
+
+        <!-- Service 3 -->
+        <div
+          class="bg-white rounded-3xl p-6 border border-amber-100/80 shadow-card hover:-translate-y-1 transition-all">
+          <div class="w-12 h-12 rounded-2xl bg-cream-100 text-brand-600 flex items-center justify-center mb-4">
+            <i class="fa-solid fa-microchip text-xl"></i>
+          </div>
+          <h3 class="font-display font-bold text-lg text-ink-900 mb-2">Crypto Bot Infrastructure</h3>
+          <p class="text-sm text-ink-600 leading-relaxed">
+            Merancang ekosistem server berkecepatan tinggi khusus bot trading crypto &amp; Expert Advisor Forex,
+            memastikan latensi sangat rendah dan sistem andal 24/7.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== MY SKILLS SECTION ==================== -->
+  <section id="skills" class="py-16 sm:py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="mb-8">
+        <div class="w-12 h-1.5 bg-brand-500 rounded-full mb-3"></div>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-ink-900">My Skills</h2>
+        <p class="text-ink-600 text-sm sm:text-base mt-1">Teknologi &amp; tools yang saya kuasai:</p>
+      </div>
+
+      <!-- Tech Icon Cards Grid (Matches Mockup Clean White Rounded Cards) -->
+      <div id="skills-grid" class="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 gap-3.5 sm:gap-4 mb-10">
+        <!-- Populated dynamically via JS for clean maintainability -->
+      </div>
+
+      <!-- Core Proficiency Bars (Real percentages from aceptriana.my.id) -->
+      <div class="bg-cream-100/70 border border-amber-100 rounded-3xl p-6 sm:p-8">
+        <h3 class="font-display font-bold text-lg text-ink-900 mb-5">Tingkat Keahlian Utama</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div>
+            <div class="flex justify-between text-sm font-semibold mb-2">
+              <span class="text-ink-900">System Administration (Linux / RHCSA)</span>
+              <span class="text-brand-600">95%</span>
+            </div>
+            <div class="w-full h-2.5 bg-white rounded-full overflow-hidden border border-amber-100">
+              <div class="h-full bg-brand-500 rounded-full" style="width: 95%"></div>
+            </div>
+          </div>
+          <div>
+            <div class="flex justify-between text-sm font-semibold mb-2">
+              <span class="text-ink-900">Full-Stack Web Development</span>
+              <span class="text-brand-600">90%</span>
+            </div>
+            <div class="w-full h-2.5 bg-white rounded-full overflow-hidden border border-amber-100">
+              <div class="h-full bg-brand-500 rounded-full" style="width: 90%"></div>
+            </div>
+          </div>
+          <div>
+            <div class="flex justify-between text-sm font-semibold mb-2">
+              <span class="text-ink-900">Web3 &amp; Smart Contracts</span>
+              <span class="text-brand-600">85%</span>
+            </div>
+            <div class="w-full h-2.5 bg-white rounded-full overflow-hidden border border-amber-100">
+              <div class="h-full bg-brand-500 rounded-full" style="width: 85%"></div>
+            </div>
+          </div>
+          <div>
+            <div class="flex justify-between text-sm font-semibold mb-2">
+              <span class="text-ink-900">Cloud, Docker &amp; DevOps</span>
+              <span class="text-brand-600">80%</span>
+            </div>
+            <div class="w-full h-2.5 bg-white rounded-full overflow-hidden border border-amber-100">
+              <div class="h-full bg-brand-500 rounded-full" style="width: 80%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== MY PROJECTS SECTION ==================== -->
+  <section id="projects" class="py-16 sm:py-20 bg-cream-50 border-t border-amber-100/70">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Header Row (Matches Mockup) -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
+        <div>
+          <div class="w-12 h-1.5 bg-brand-500 rounded-full mb-3"></div>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-ink-900">My Projects</h2>
+          <p class="text-ink-600 text-sm sm:text-base mt-1">Beberapa project unggulan yang pernah saya kerjakan:</p>
+        </div>
+
+        <button id="toggle-all-projects" onclick="toggleShowAllProjects()"
+          class="self-start md:self-auto inline-flex items-center gap-2 bg-white hover:bg-brand-500 text-ink-900 border border-brand-500/70 font-semibold text-sm px-5 py-2.5 rounded-full shadow-sm transition-all cursor-pointer">
+          <span id="toggle-all-text">View All Projects (15)</span>
+          <i class="fa-solid fa-arrow-right text-xs"></i>
+        </button>
+      </div>
+
+      <!-- Category Filter Pills -->
+      <div class="flex flex-wrap gap-2 mb-8" role="tablist" aria-label="Filter Kategori Proyek">
+        <button onclick="filterProjects('Semua')" data-filter="Semua"
+          class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-ink-900 text-white transition-all cursor-pointer">Semua</button>
+        <button onclick="filterProjects('Web3 & Crypto')" data-filter="Web3 & Crypto"
+          class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-white text-ink-600 border border-amber-200/70 hover:bg-cream-100 transition-all cursor-pointer">Web3
+          &amp; Crypto</button>
+        <button onclick="filterProjects('Web & Apps')" data-filter="Web & Apps"
+          class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-white text-ink-600 border border-amber-200/70 hover:bg-cream-100 transition-all cursor-pointer">Web
+          &amp; Apps</button>
+        <button onclick="filterProjects('System & Server')" data-filter="System & Server"
+          class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-white text-ink-600 border border-amber-200/70 hover:bg-cream-100 transition-all cursor-pointer">System
+          &amp; Server</button>
+        <button onclick="filterProjects('Trading')" data-filter="Trading"
+          class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-white text-ink-600 border border-amber-200/70 hover:bg-cream-100 transition-all cursor-pointer">Trading
+          &amp; Bot</button>
+      </div>
+
+      <!-- Projects Grid -->
+      <div id="projects-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Rendered dynamically from real aceptriana.my.id/proyek data -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== EXPERIENCE, EDUCATION & CERTIFICATIONS ==================== -->
+  <section id="experience" class="py-16 sm:py-20 bg-white border-t border-amber-100/70">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div>
+          <div class="w-12 h-1.5 bg-brand-500 rounded-full mb-3"></div>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-ink-900">Perjalanan &amp; Sertifikasi</h2>
+          <p class="text-ink-600 text-sm sm:text-base mt-1">Rekam jejak karir, pendidikan, dan sertifikasi profesional.
+          </p>
+        </div>
+
+        <!-- Tab Switcher -->
+        <div class="inline-flex bg-cream-100 p-1.5 rounded-full border border-amber-200/60 self-start">
+          <button onclick="switchJourneyTab('pengalaman')" id="tab-pengalaman"
+            class="journey-tab px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-brand-500 text-ink-900 transition-all cursor-pointer">Pengalaman</button>
+          <button onclick="switchJourneyTab('pendidikan')" id="tab-pendidikan"
+            class="journey-tab px-4 py-2 rounded-full text-xs sm:text-sm font-semibold text-ink-600 hover:text-ink-900 transition-all cursor-pointer">Pendidikan</button>
+          <button onclick="switchJourneyTab('sertifikasi')" id="tab-sertifikasi"
+            class="journey-tab px-4 py-2 rounded-full text-xs sm:text-sm font-semibold text-ink-600 hover:text-ink-900 transition-all cursor-pointer">Sertifikasi</button>
+        </div>
+      </div>
+
+      <!-- Tab Panel: Pengalaman -->
+      <div id="panel-pengalaman" class="journey-panel grid grid-cols-1 md:grid-cols-2 gap-5">
+        <article class="bg-cream-50 border border-amber-200/70 rounded-3xl p-6 hover:shadow-card transition-all">
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <span class="text-xs font-bold bg-brand-500/15 text-brand-600 px-3 py-1 rounded-full">2026 - Sekarang</span>
+            <i class="fa-solid fa-briefcase text-brand-500"></i>
+          </div>
+          <h3 class="font-display font-bold text-lg text-ink-900 mb-1">Direktur IT â€” PT Alfatih Meridian Group</h3>
+          <p class="text-sm text-ink-600 leading-relaxed">
+            Memimpin strategi teknologi informasi perusahaan serta merancang dan membangun aplikasi Project Management
+            (PM) dan sistem internal lainnya.
+          </p>
+        </article>
+        <div class="bg-cream-50 border border-amber-100 rounded-3xl p-6 hover:shadow-card transition">
+          <span class="inline-block text-xs font-bold bg-brand-500/20 text-brand-600 px-3 py-1 rounded-full mb-3">2025 -
+            2026</span>
+          <h3 class="font-display font-bold text-lg text-ink-900">IT â€” PT. Alma Indonesia Raya</h3>
+          <p class="text-sm text-ink-600 mt-2 leading-relaxed">
+            Membangun dan mengelola infrastruktur server bot trading cryptocurrency, mengembangkan Expert Advisor Forex,
+            membuat website profil perusahaan resmi, serta implementasi keamanan dan optimasi server.
+          </p>
+        </div>
+
+        <div class="bg-cream-50 border border-amber-100 rounded-3xl p-6 hover:shadow-card transition">
+          <span class="inline-block text-xs font-bold bg-brand-500/20 text-brand-600 px-3 py-1 rounded-full mb-3">2024 -
+            2025</span>
+          <h3 class="font-display font-bold text-lg text-ink-900">IT â€” PT. Cipta Duta Wacana</h3>
+          <p class="text-sm text-ink-600 mt-2 leading-relaxed">
+            Manajemen proyek IT dan administrasi sistem, pengelolaan server dan pengembangan sistem yang efisien, desain
+            sosial media branding, serta pengelolaan CMS e-commerce Migastore.co.id.
+          </p>
+        </div>
+
+        <div class="bg-cream-50 border border-amber-100 rounded-3xl p-6 hover:shadow-card transition">
+          <span
+            class="inline-block text-xs font-bold bg-neutral-200 text-ink-900 px-3 py-1 rounded-full mb-3">2023</span>
+          <h3 class="font-display font-bold text-lg text-ink-900">MSIB Batch 5 â€” Infinite Learning</h3>
+          <p class="text-sm text-ink-600 mt-2 leading-relaxed">
+            Mengikuti program sertifikasi RHCSA (Red Hat Certified System Administrator) di UPI Bandung untuk
+            pengembangan kemampuan teknis mendalam dalam administrasi sistem Linux.
+          </p>
+        </div>
+
+        <div class="bg-cream-50 border border-amber-100 rounded-3xl p-6 hover:shadow-card transition">
+          <span
+            class="inline-block text-xs font-bold bg-neutral-200 text-ink-900 px-3 py-1 rounded-full mb-3">2023</span>
+          <h3 class="font-display font-bold text-lg text-ink-900">P2MW &amp; PPK Ormawa â€” UNIKU</h3>
+          <p class="text-sm text-ink-600 mt-2 leading-relaxed">
+            Mengembangkan e-commerce Demei.id Bouquet Handcraft dengan optimasi SEO (P2MW) serta inovasi E-Trashbank
+            untuk pengelolaan sampah digital bersama HIMA SI UNIKU (PPK Ormawa).
+          </p>
+        </div>
+
+        <div class="bg-cream-50 border border-amber-100 rounded-3xl p-6 hover:shadow-card transition md:col-span-2">
+          <span
+            class="inline-block text-xs font-bold bg-neutral-200 text-ink-900 px-3 py-1 rounded-full mb-3">2022</span>
+          <h3 class="font-display font-bold text-lg text-ink-900">PMM Angkatan ke-2 â€” ITB STIKOM Bali</h3>
+          <p class="text-sm text-ink-600 mt-2 leading-relaxed">
+            Berpartisipasi dalam Pertukaran Mahasiswa Merdeka dan membangun sistem <strong>Tiang Tani</strong> yang
+            mendukung efisiensi dan produktivitas di bidang pertanian.
+          </p>
+        </div>
+      </div>
+
+      <!-- Tab Panel: Pendidikan -->
+      <div id="panel-pendidikan" class="journey-panel hidden grid grid-cols-1 md:grid-cols-2 gap-5">
+        <div class="bg-cream-50 border border-amber-100 rounded-3xl p-6">
+          <div class="flex items-center gap-3 mb-3">
+            <div
+              class="w-12 h-12 rounded-2xl bg-white border border-amber-200/70 p-1.5 flex items-center justify-center overflow-hidden shrink-0">
+              <img src="/assets/img/universitas-kuningan.png" alt="Logo Universitas Kuningan"
+                class="w-full h-full object-contain" />
+            </div>
+            <div>
+              <span class="text-xs font-bold text-brand-600">2021 - 2025</span>
+              <h3 class="font-display font-bold text-lg text-ink-900">Universitas Kuningan</h3>
+            </div>
+          </div>
+          <p class="text-sm font-semibold text-ink-900 mb-1">S1 â€” Sistem Informasi (Sarjana Komputer)</p>
+          <p class="text-sm text-ink-600 leading-relaxed">
+            Fokus pada pengembangan sistem cerdas, arsitektur perangkat lunak, dan manajemen infrastruktur IT.
+          </p>
+        </div>
+
+        <div class="bg-cream-50 border border-amber-100 rounded-3xl p-6">
+          <div class="flex items-center gap-3 mb-3">
+            <div
+              class="w-12 h-12 rounded-2xl bg-white border border-amber-200/70 p-1.5 flex items-center justify-center overflow-hidden shrink-0">
+              <img src="/assets/img/smk-cibening.png" alt="Logo SMK Cibening" class="w-full h-full object-contain" />
+            </div>
+            <div>
+              <span class="text-xs font-bold text-ink-600">2018 - 2020</span>
+              <h3 class="font-display font-bold text-lg text-ink-900">SMK Cibening</h3>
+            </div>
+          </div>
+          <p class="text-sm font-semibold text-ink-900 mb-1">Teknik Komputer dan Jaringan (TKJ)</p>
+          <p class="text-sm text-ink-600 leading-relaxed">
+            Mempelajari dasar-dasar jaringan komputer, perakitan perangkat keras, dan administrasi server tingkat dasar.
+          </p>
+        </div>
+      </div>
+
+      <!-- Tab Panel: Sertifikasi -->
+      <div id="panel-sertifikasi" class="journey-panel hidden grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <!-- Populated cleanly with real certifications from aceptriana.my.id/tentang -->
+        <div class="flex items-center gap-3.5 bg-cream-50 border border-amber-200/70 rounded-2xl p-4">
+          <div
+            class="w-12 h-12 rounded-xl bg-white border border-amber-200/70 p-1 flex items-center justify-center shrink-0 overflow-hidden">
+            <img src="/assets/img/sertifikat/Red_Hat_Certified_System_Administrator__RHCSA__Badge20231214-29-2oesfo.png"
+              alt="RHCSA" class="w-full h-full object-contain" /></div>
+          <div>
+            <h4 class="font-bold text-sm text-ink-900">Red Hat Certified System Administrator (RHCSA)</h4>
+            <p class="text-xs text-ink-600">Sertifikasi Profesional</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-3.5 bg-cream-50 border border-amber-100 rounded-2xl p-4">
+          <div
+            class="w-12 h-12 rounded-xl bg-white border border-amber-200/70 p-1 flex items-center justify-center shrink-0 overflow-hidden">
+            <img src="/assets/img/sertifikat/Juara 1 Analisis Program.png" alt="Juara 1 Analisis Program"
+              class="w-full h-full object-cover rounded-lg" /></div>
+          <div>
+            <h4 class="font-bold text-sm text-ink-900">Juara 1 Analisis Program</h4>
+            <p class="text-xs text-ink-600">Penghargaan Kompetisi</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-3.5 bg-cream-50 border border-amber-100 rounded-2xl p-4">
+          <div
+            class="w-12 h-12 rounded-xl bg-white border border-amber-200/70 p-1 flex items-center justify-center shrink-0 overflow-hidden">
+            <img src="/assets/img/sertifikat/Linux System Administration.png" alt="Linux System Administration"
+              class="w-full h-full object-cover rounded-lg" /></div>
+          <div>
+            <h4 class="font-bold text-sm text-ink-900">Linux System Administration</h4>
+            <p class="text-xs text-ink-600">Infrastruktur &amp; Server</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-3.5 bg-cream-50 border border-amber-100 rounded-2xl p-4">
+          <div
+            class="w-12 h-12 rounded-xl bg-white border border-amber-200/70 p-1 flex items-center justify-center shrink-0 overflow-hidden">
+            <img src="/assets/img/sertifikat/NCE4.png" alt="NCE4 & NCE7"
+              class="w-full h-full object-cover rounded-lg" /></div>
+          <div>
+            <h4 class="font-bold text-sm text-ink-900">Network Computer Engineering (NCE4 &amp; NCE7)</h4>
+            <p class="text-xs text-ink-600">Jaringan Komputer</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-3.5 bg-cream-50 border border-amber-100 rounded-2xl p-4">
+          <div
+            class="w-12 h-12 rounded-xl bg-white border border-amber-200/70 p-1 flex items-center justify-center shrink-0 overflow-hidden">
+            <img src="/assets/img/sertifikat/Cyber Academy.png" alt="Cyber Academy"
+              class="w-full h-full object-cover rounded-lg" /></div>
+          <div>
+            <h4 class="font-bold text-sm text-ink-900">Cyber Academy &amp; Cybersecurity Awareness</h4>
+            <p class="text-xs text-ink-600">Keamanan Siber</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-3.5 bg-cream-50 border border-amber-100 rounded-2xl p-4">
+          <div
+            class="w-12 h-12 rounded-xl bg-white border border-amber-200/70 p-1 flex items-center justify-center shrink-0 overflow-hidden">
+            <img src="/assets/img/sertifikat/NCE7.png" alt="NCE7" class="w-full h-full object-cover rounded-lg" /></div>
+          <div>
+            <h4 class="font-bold text-sm text-ink-900">Network Computer Engineering (NCE7)</h4>
+            <p class="text-xs text-ink-600">Jaringan Komputer</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-3.5 bg-cream-50 border border-amber-100 rounded-2xl p-4">
+          <div
+            class="w-12 h-12 rounded-xl bg-white border border-amber-200/70 p-1 flex items-center justify-center shrink-0 overflow-hidden">
+            <img src="/assets/img/sertifikat/Cybersecurity Awareness Cybersecurity Terminology.png"
+              alt="Cybersecurity Awareness" class="w-full h-full object-cover rounded-lg" /></div>
+          <div>
+            <h4 class="font-bold text-sm text-ink-900">Cybersecurity Awareness &amp; Terminology</h4>
+            <p class="text-xs text-ink-600">Keamanan Siber</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-3.5 bg-cream-50 border border-amber-100 rounded-2xl p-4">
+          <div
+            class="w-12 h-12 rounded-xl bg-white border border-amber-200/70 p-1 flex items-center justify-center shrink-0 overflow-hidden">
+            <img src="/assets/img/sertifikat/Python Programing.png" alt="Python Programming"
+              class="w-full h-full object-cover rounded-lg" /></div>
+          <div>
+            <h4 class="font-bold text-sm text-ink-900">Python Programming</h4>
+            <p class="text-xs text-ink-600">Pemrograman</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-3.5 bg-cream-50 border border-amber-100 rounded-2xl p-4">
+          <div
+            class="w-12 h-12 rounded-xl bg-white border border-amber-200/70 p-1 flex items-center justify-center shrink-0 overflow-hidden">
+            <img src="/assets/img/sertifikat/Python Data.png" alt="Python Data"
+              class="w-full h-full object-cover rounded-lg" /></div>
+          <div>
+            <h4 class="font-bold text-sm text-ink-900">Python Data Science</h4>
+            <p class="text-xs text-ink-600">Data &amp; Analitik</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-3.5 bg-cream-50 border border-amber-100 rounded-2xl p-4">
+          <div
+            class="w-12 h-12 rounded-xl bg-white border border-amber-200/70 p-1 flex items-center justify-center shrink-0 overflow-hidden">
+            <img src="/assets/img/sertifikat/Database.png" alt="Database"
+              class="w-full h-full object-cover rounded-lg" /></div>
+          <div>
+            <h4 class="font-bold text-sm text-ink-900">Database Administration</h4>
+            <p class="text-xs text-ink-600">Basis Data</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-3.5 bg-cream-50 border border-amber-100 rounded-2xl p-4">
+          <div
+            class="w-12 h-12 rounded-xl bg-white border border-amber-200/70 p-1 flex items-center justify-center shrink-0 overflow-hidden">
+            <img src="/assets/img/sertifikat/MSIB.png" alt="MSIB" class="w-full h-full object-cover rounded-lg" /></div>
+          <div>
+            <h4 class="font-bold text-sm text-ink-900">MSIB Kampus Merdeka</h4>
+            <p class="text-xs text-ink-600">Program Nasional</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-3.5 bg-cream-50 border border-amber-100 rounded-2xl p-4">
+          <div
+            class="w-12 h-12 rounded-xl bg-white border border-amber-200/70 p-1 flex items-center justify-center shrink-0 overflow-hidden">
+            <img src="/assets/img/sertifikat/p2mw.png" alt="P2MW" class="w-full h-full object-cover rounded-lg" /></div>
+          <div>
+            <h4 class="font-bold text-sm text-ink-900">P2MW Kemendikbud</h4>
+            <p class="text-xs text-ink-600">Hibah Inovasi</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-3.5 bg-cream-50 border border-amber-100 rounded-2xl p-4">
+          <div
+            class="w-12 h-12 rounded-xl bg-white border border-amber-200/70 p-1 flex items-center justify-center shrink-0 overflow-hidden">
+            <img src="/assets/img/sertifikat/pmm.png" alt="PMM" class="w-full h-full object-cover rounded-lg" /></div>
+          <div>
+            <h4 class="font-bold text-sm text-ink-900">Pertukaran Mahasiswa Merdeka (PMM)</h4>
+            <p class="text-xs text-ink-600">Program Nasional</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-3.5 bg-cream-50 border border-amber-100 rounded-2xl p-4">
+          <div
+            class="w-12 h-12 rounded-xl bg-white border border-amber-200/70 p-1 flex items-center justify-center shrink-0 overflow-hidden">
+            <img src="/assets/img/sertifikat/ppk.png" alt="PPK Ormawa" class="w-full h-full object-cover rounded-lg" />
+          </div>
+          <div>
+            <h4 class="font-bold text-sm text-ink-900">PPK Ormawa</h4>
+            <p class="text-xs text-ink-600">Pengabdian &amp; Inovasi</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-3.5 bg-cream-50 border border-amber-100 rounded-2xl p-4">
+          <div
+            class="w-12 h-12 rounded-xl bg-white border border-amber-200/70 p-1 flex items-center justify-center shrink-0 overflow-hidden">
+            <img src="/assets/img/sertifikat/Healthkathon.png" alt="Healthkathon"
+              class="w-full h-full object-cover rounded-lg" /></div>
+          <div>
+            <h4 class="font-bold text-sm text-ink-900">BPJS Healthkathon</h4>
+            <p class="text-xs text-ink-600">Kompetisi Teknologi</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-3.5 bg-cream-50 border border-amber-100 rounded-2xl p-4">
+          <div
+            class="w-12 h-12 rounded-xl bg-white border border-amber-200/70 p-1 flex items-center justify-center shrink-0 overflow-hidden">
+            <img src="/assets/img/sertifikat/TKJ.jpg" alt="TKJ" class="w-full h-full object-cover rounded-lg" /></div>
+          <div>
+            <h4 class="font-bold text-sm text-ink-900">Kompetensi Teknik Komputer &amp; Jaringan</h4>
+            <p class="text-xs text-ink-600">Sertifikasi Keahlian</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== LET'S WORK TOGETHER DARK BANNER (Matches Mockup Bottom) ==================== -->
+  <section id="contact" class="py-12 sm:py-16 bg-cream-50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="relative overflow-hidden bg-ink-900 text-white rounded-[2rem] p-7 sm:p-10 lg:p-12 shadow-xl">
+        <!-- Decorative Amber Glow -->
+        <div class="pointer-events-none absolute -right-16 -top-16 w-64 h-64 bg-brand-500/20 rounded-full blur-3xl">
+        </div>
+
+        <div class="relative z-10 flex flex-col lg:flex-row lg:items-center justify-between gap-8">
+          <div class="flex items-start sm:items-center gap-5">
+            <div
+              class="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-brand-500/15 border border-brand-500/30 flex items-center justify-center shrink-0">
+              <i class="fa-solid fa-paper-plane text-brand-400 text-2xl sm:text-3xl"></i>
+            </div>
+            <div>
+              <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-white">Let's Work Together!</h2>
+              <p class="text-neutral-300 text-sm sm:text-base mt-1 max-w-xl">
+                Punya project menarik atau pertanyaan seputar Server, Web Development, maupun Web3? Jangan ragu untuk
+                menghubungi saya.
+              </p>
+              <div class="flex flex-wrap items-center gap-4 mt-3 text-xs sm:text-sm text-neutral-400">
+                <button onclick="copyEmail()"
+                  class="inline-flex items-center gap-2 hover:text-brand-400 transition cursor-pointer">
+                  <i class="fa-solid fa-envelope text-brand-500"></i>
+                  <span>aceptriana.id@proton.me</span>
+                  <i class="fa-regular fa-copy text-xs opacity-70"></i>
+                </button>
+                <span class="inline-flex items-center gap-2">
+                  <i class="fa-solid fa-location-dot text-brand-500"></i>
+                  <span>Bandung, Jawa Barat</span>
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap gap-3 shrink-0">
+            <button onclick="openContactModal()"
+              class="inline-flex items-center justify-center gap-2 bg-brand-500 hover:bg-brand-400 text-ink-900 font-bold text-sm sm:text-base px-7 py-3.5 rounded-full shadow-glow hover:-translate-y-0.5 transition-all cursor-pointer">
+              <span>Contact Me</span>
+              <i class="fa-solid fa-arrow-right text-xs"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Compact Footer -->
+      <div id="footer-placeholder"></div>
+    </div>
+  </section>
+
+  <!-- ==================== MOBILE STICKY BOTTOM NAVIGATION BAR (Matches Mockup Phone) ==================== -->
+  <nav aria-label="Navigasi Mobile Bawah"
+    class="md:hidden fixed bottom-0 inset-x-0 z-40 px-3 pb-3 pt-1 pointer-events-none">
+    <div
+      class="pointer-events-auto max-w-md mx-auto bg-ink-900/95 backdrop-blur-md text-neutral-400 rounded-3xl px-2 py-2.5 shadow-2xl border border-white/10 grid grid-cols-5 items-center">
+      <a href="#home" data-mobile-nav="home"
+        class="mobile-nav-link flex flex-col items-center gap-1 py-1 text-brand-400 transition-colors">
+        <i class="fa-solid fa-house text-base"></i>
+        <span class="text-[10px] font-semibold">Home</span>
+      </a>
+      <a href="#about" data-mobile-nav="about"
+        class="mobile-nav-link flex flex-col items-center gap-1 py-1 hover:text-white transition-colors">
+        <i class="fa-solid fa-user text-base"></i>
+        <span class="text-[10px] font-medium">About</span>
+      </a>
+      <a href="#skills" data-mobile-nav="skills"
+        class="mobile-nav-link flex flex-col items-center gap-1 py-1 hover:text-white transition-colors">
+        <i class="fa-solid fa-layer-group text-base"></i>
+        <span class="text-[10px] font-medium">Skills</span>
+      </a>
+      <a href="#projects" data-mobile-nav="projects"
+        class="mobile-nav-link flex flex-col items-center gap-1 py-1 hover:text-white transition-colors">
+        <i class="fa-solid fa-briefcase text-base"></i>
+        <span class="text-[10px] font-medium">Projects</span>
+      </a>
+      <a href="#contact" data-mobile-nav="contact"
+        class="mobile-nav-link flex flex-col items-center gap-1 py-1 hover:text-white transition-colors">
+        <i class="fa-solid fa-paper-plane text-base"></i>
+        <span class="text-[10px] font-medium">Contact</span>
+      </a>
+    </div>
+  </nav>
+
+  <!-- ==================== PROJECT DETAIL MODAL ==================== -->
+  <div id="project-modal"
+    class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-ink-900/60 backdrop-blur-sm">
+    <div
+      class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-7 shadow-2xl border border-amber-100 relative animate-fade">
+      <button onclick="closeProjectModal()" aria-label="Tutup Modal"
+        class="absolute top-5 right-5 w-9 h-9 rounded-full bg-cream-100 hover:bg-brand-500 text-ink-900 flex items-center justify-center transition cursor-pointer">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <span id="modal-category"
+        class="inline-block text-xs font-bold bg-brand-500/20 text-brand-600 px-3 py-1 rounded-full mb-3">Category</span>
+      <h3 id="modal-title" class="font-display font-extrabold text-2xl text-ink-900 mb-3">Project Title</h3>
+      <p id="modal-desc" class="text-sm sm:text-base text-ink-600 leading-relaxed mb-5"></p>
+      <div class="mb-6">
+        <p class="text-xs font-bold uppercase tracking-wider text-ink-600 mb-2">Tech Stack</p>
+        <div id="modal-tags" class="flex flex-wrap gap-2"></div>
+      </div>
+      <div class="flex flex-wrap gap-3">
+        <a href="https://www.aceptriana.my.id/proyek" target="_blank" rel="noopener noreferrer"
+          class="flex-1 inline-flex items-center justify-center gap-2 bg-ink-900 hover:bg-ink-800 text-white text-sm font-semibold px-5 py-3 rounded-full transition">
+          <i class="fa-solid fa-arrow-up-right-from-square text-xs text-brand-400"></i>
+          <span>Lihat di aceptriana.my.id</span>
+        </a>
+        <button onclick="closeProjectModal(); openContactModal();"
+          class="inline-flex items-center justify-center gap-2 bg-brand-500 hover:bg-brand-400 text-ink-900 text-sm font-bold px-5 py-3 rounded-full transition cursor-pointer">
+          <span>Diskusikan</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== CONTACT MODAL ==================== -->
+  <div id="contact-modal"
+    class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-ink-900/60 backdrop-blur-sm">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-7 shadow-2xl border border-amber-100 relative">
+      <button onclick="closeContactModal()" aria-label="Tutup Modal Kontak"
+        class="absolute top-5 right-5 w-9 h-9 rounded-full bg-cream-100 hover:bg-brand-500 text-ink-900 flex items-center justify-center transition cursor-pointer">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <h3 class="font-display font-extrabold text-2xl text-ink-900 mb-1">Kirim Pesan</h3>
+      <p class="text-sm text-ink-600 mb-5">Diskusikan proyek Web, Server Linux, atau Web3 Anda bersama saya.</p>
+
+      <form id="contact-form" onsubmit="handleContactSubmit(event)" class="space-y-4">
+        <div>
+          <label for="sender-name" class="block text-xs font-semibold text-ink-900 mb-1.5">Nama Lengkap</label>
+          <input id="sender-name" type="text" required placeholder="Nama Anda"
+            class="w-full px-4 py-3 rounded-2xl bg-cream-50 border border-amber-200/80 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500" />
+        </div>
+        <div>
+          <label for="sender-email" class="block text-xs font-semibold text-ink-900 mb-1.5">Email</label>
+          <input id="sender-email" type="email" required placeholder="nama@email.com"
+            class="w-full px-4 py-3 rounded-2xl bg-cream-50 border border-amber-200/80 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500" />
+        </div>
+        <div>
+          <label for="sender-msg" class="block text-xs font-semibold text-ink-900 mb-1.5">Pesan / Detail Proyek</label>
+          <textarea id="sender-msg" rows="3" required placeholder="Ceritakan kebutuhan proyek Anda..."
+            class="w-full px-4 py-3 rounded-2xl bg-cream-50 border border-amber-200/80 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500"></textarea>
+        </div>
+        <button type="submit"
+          class="w-full bg-brand-500 hover:bg-brand-400 text-ink-900 font-bold text-sm py-3.5 rounded-full shadow-glow transition cursor-pointer">
+          <i class="fa-solid fa-paper-plane mr-1.5"></i> Kirim Pesan Sekarang
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==================== CV PREVIEW / DOWNLOAD MODAL ==================== -->
+  <div id="cv-modal"
+    class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-ink-900/60 backdrop-blur-sm">
+    <div
+      class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-7 shadow-2xl border border-amber-100 relative text-center">
+      <button onclick="closeCVModal()" aria-label="Tutup Modal CV"
+        class="absolute top-5 right-5 w-9 h-9 rounded-full bg-cream-100 hover:bg-brand-500 text-ink-900 flex items-center justify-center transition cursor-pointer">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div class="w-14 h-14 rounded-2xl bg-brand-500/20 text-brand-600 flex items-center justify-center mx-auto mb-4">
+        <i class="fa-solid fa-file-arrow-down text-2xl"></i>
+      </div>
+      <h3 class="font-display font-extrabold text-xl text-ink-900 mb-2">Unduh CV Acep Triana</h3>
+      <p class="text-sm text-ink-600 mb-6">
+        Akses resume resmi terbaru (System Administrator RHCSA &amp; Full-Stack Web3 Developer) langsung melalui portal
+        portofolio resmi.
+      </p>
+      <div class="flex flex-col gap-2.5">
+        <a href="https://www.aceptriana.my.id/" target="_blank" rel="noopener noreferrer"
+          class="w-full bg-ink-900 hover:bg-ink-800 text-white font-semibold text-sm py-3.5 rounded-full transition">
+          Buka Portal CV di aceptriana.my.id
+        </a>
+        <button onclick="closeCVModal()"
+          class="w-full bg-cream-100 hover:bg-cream-200 text-ink-900 font-semibold text-sm py-3 rounded-full transition cursor-pointer">
+          Tutup
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== TOAST NOTIFICATION ==================== -->
+  <div id="toast"
+    class="fixed top-20 right-4 z-50 hidden items-center gap-2.5 bg-ink-900 text-white text-xs sm:text-sm font-medium px-4 py-3 rounded-2xl shadow-xl border border-brand-500/40">
+    <i class="fa-solid fa-circle-check text-brand-400"></i>
+    <span id="toast-message">Berhasil!</span>
+  </div>
+
+  <!-- ==================== INTERACTIVE JAVASCRIPT ==================== -->
+  <script>
+    // ---------- 1. REAL SKILLS DATA (from aceptriana.my.id) ----------
+    const skillsData = [
+      { name: 'Linux / RHEL', icon: 'fa-brands fa-redhat', color: 'text-red-600' },
+      { name: 'Docker', icon: 'fa-brands fa-docker', color: 'text-sky-500' },
+      { name: 'Node.js', icon: 'fa-brands fa-node-js', color: 'text-emerald-600' },
+      { name: 'React', icon: 'fa-brands fa-react', color: 'text-cyan-500' },
+      { name: 'Solidity / Web3', icon: 'fa-brands fa-ethereum', color: 'text-indigo-600' },
+      { name: 'PHP / CI', icon: 'fa-brands fa-php', color: 'text-indigo-500' },
+      { name: 'Flutter', icon: 'fa-solid fa-mobile-screen-button', color: 'text-sky-500' },
+      { name: 'Python', icon: 'fa-brands fa-python', color: 'text-amber-500' },
+      { name: 'JavaScript', icon: 'fa-brands fa-js', color: 'text-yellow-500' },
+      { name: 'MySQL / PG', icon: 'fa-solid fa-database', color: 'text-blue-600' },
+      { name: 'AWS / Cloud', icon: 'fa-brands fa-aws', color: 'text-orange-500' },
+      { name: 'Git / DevOps', icon: 'fa-brands fa-git-alt', color: 'text-orange-600' }
+    ];
+
+    // ---------- 2. REAL PROJECTS DATA (15 Projects from aceptriana.my.id/proyek) ----------
+    const projectsData = [
+      {
+        title: 'AcepFi - Web3 DeFi App',
+        category: 'Web3 & Crypto',
+        badge: 'Web3 / DeFi',
+        desc: 'Aplikasi keuangan terdesentralisasi yang menyediakan fitur swap token, penyediaan likuiditas (pools), dan yield farming di jaringan blockchain.',
+        tags: ['Next.js', 'Solidity', 'Web3.js', 'Tailwind CSS'],
+        icon: 'fa-solid fa-coins',
+        accent: 'from-ink-900 to-neutral-800'
+      },
+      {
+        title: 'Token Launchpad',
+        category: 'Web3 & Crypto',
+        badge: 'Web3 / DApp',
+        desc: 'Launchpad terdesentralisasi untuk membuat dan meluncurkan token baru secara aman dengan fitur presale dan vesting otomatis.',
+        tags: ['React', 'Solidity', 'Ethers.js', 'Hardhat'],
+        icon: 'fa-solid fa-rocket',
+        accent: 'from-amber-500 to-orange-500'
+      },
+      {
+        title: 'NFT Marketplace',
+        category: 'Web3 & Crypto',
+        badge: 'Web3 / NFT',
+        desc: 'Platform untuk mencetak (minting), membeli, dan menjual Token Non-Fungible dengan integrasi smart contract dan penyimpanan IPFS.',
+        tags: ['Next.js', 'Solidity', 'IPFS', 'Polygon'],
+        icon: 'fa-solid fa-gem',
+        accent: 'from-indigo-900 to-slate-900'
+      },
+      {
+        title: 'Crypto Portfolio Tracker',
+        category: 'Web3 & Crypto',
+        badge: 'Web3 / Analytics',
+        desc: 'Dashboard analitik real-time untuk melacak aset cryptocurrency, saldo dompet, dan performa investasi DeFi lintas jaringan.',
+        tags: ['React', 'TypeScript', 'Chart.js', 'Web3 APIs'],
+        icon: 'fa-solid fa-chart-pie',
+        accent: 'from-slate-900 to-zinc-800'
+      },
+      {
+        title: 'Server Infrastructure RHCSA',
+        category: 'System & Server',
+        badge: 'System Admin',
+        desc: 'Implementasi dan manajemen infrastruktur server Linux berstandar sertifikasi RHCSA meliputi konfigurasi otomatis, monitoring, dan hardening.',
+        tags: ['Linux', 'RHEL', 'Ansible', 'Prometheus'],
+        icon: 'fa-solid fa-server',
+        accent: 'from-red-900 to-ink-900'
+      },
+      {
+        title: 'Dashboard Monitoring FFTH MikroTik',
+        category: 'System & Server',
+        badge: 'Network / SysAdmin',
+        desc: 'Dashboard pemantauan jaringan real-time untuk infrastruktur FFTH (Fiber-to-the-Home) dengan integrasi MikroTik API dan analitik bandwidth.',
+        tags: ['Node.js', 'React', 'MikroTik API'],
+        icon: 'fa-solid fa-network-wired',
+        accent: 'from-sky-900 to-slate-900'
+      },
+      {
+        title: 'Smart Contract USDT/WETH',
+        category: 'Web3 & Crypto',
+        badge: 'Smart Contracts',
+        desc: 'Smart contract pertukaran token terdesentralisasi untuk perdagangan USDT dan WETH di Ethereum dengan manajemen liquidity pool yang aman.',
+        tags: ['Solidity', 'Hardhat', 'OpenZeppelin'],
+        icon: 'fa-solid fa-file-contract',
+        accent: 'from-emerald-900 to-ink-900'
+      },
+      {
+        title: 'Sistem ERP Modul Gudang & Keuangan',
+        category: 'Web & Apps',
+        badge: 'Enterprise',
+        desc: 'Sistem Enterprise Resource Planning dengan modul manajemen inventori gudang dan akuntansi keuangan untuk perusahaan tekstil di Bandung.',
+        tags: ['PHP', 'MySQL', 'CodeIgniter'],
+        icon: 'fa-solid fa-warehouse',
+        accent: 'from-zinc-800 to-neutral-900'
+      },
+      {
+        title: 'Platform E-Learning Wakil Penasihat Berjangka',
+        category: 'Web & Apps',
+        badge: 'Web Development',
+        desc: 'Platform e-learning komprehensif untuk penasihat komoditas berjangka dengan manajemen kursus, streaming video, dan pelacakan sertifikasi.',
+        tags: ['React', 'Node.js', 'PostgreSQL'],
+        icon: 'fa-solid fa-graduation-cap',
+        accent: 'from-blue-900 to-slate-900'
+      },
+      {
+        title: 'Bot Crypto AIWE',
+        category: 'Trading',
+        badge: 'Trading Bot',
+        desc: 'Bot trading cryptocurrency otomatis dengan analisis pasar berbasis AI/Machine Learning, manajemen risiko, dan dukungan multi-exchange.',
+        tags: ['Python', 'Binance API', 'Machine Learning'],
+        icon: 'fa-solid fa-robot',
+        accent: 'from-ink-900 to-amber-900'
+      },
+      {
+        title: 'Expert Advisor Scalping XAUUSD M1',
+        category: 'Trading',
+        badge: 'Algorithmic Trading',
+        desc: 'Expert Advisor scalping high-frequency untuk trading emas (XAUUSD) pada timeframe 1-menit dengan manajemen risiko terukur.',
+        tags: ['MQL5', 'MT5', 'Algorithmic Trading'],
+        icon: 'fa-solid fa-chart-line',
+        accent: 'from-amber-600 to-ink-900'
+      },
+      {
+        title: 'E-Trashbank',
+        category: 'Web & Apps',
+        badge: 'PPK Ormawa',
+        desc: 'Sistem pengelolaan sampah digital yang mengubah sampah menjadi tabungan rupiah bagi masyarakat. Dikembangkan dalam program PPK Ormawa HIMA SI UNIKU.',
+        tags: ['PHP', 'MySQL', 'Bootstrap'],
+        icon: 'fa-solid fa-recycle',
+        accent: 'from-emerald-800 to-teal-900'
+      },
+      {
+        title: 'Demei.id E-Commerce',
+        category: 'Web & Apps',
+        badge: 'P2MW E-Commerce',
+        desc: 'Website e-commerce dengan optimasi SEO untuk produk kerajinan tangan dan buket. Dikembangkan dalam program hibah P2MW.',
+        tags: ['CodeIgniter', 'MySQL', 'SEO'],
+        icon: 'fa-solid fa-bag-shopping',
+        accent: 'from-rose-900 to-ink-900'
+      },
+      {
+        title: 'E-Commerce Shafa Store',
+        category: 'Web & Apps',
+        badge: 'E-Commerce',
+        desc: 'Platform e-commerce distribusi fashion sarimbit dengan manajemen inventori, integrasi payment gateway, dan pelacakan pengiriman.',
+        tags: ['CodeIgniter', 'MySQL', 'Payment Gateway'],
+        icon: 'fa-solid fa-shirt',
+        accent: 'from-purple-900 to-ink-900'
+      },
+      {
+        title: 'E-Commerce Mantra Jaya Tani',
+        category: 'Web & Apps',
+        badge: 'E-Commerce',
+        desc: 'Platform e-commerce untuk penjualan perlengkapan dan kebutuhan pertanian dengan antarmuka ramah petani dan manajemen pesanan bulk.',
+        tags: ['PHP', 'MySQL', 'Bootstrap'],
+        icon: 'fa-solid fa-seedling',
+        accent: 'from-green-900 to-ink-900'
+      }
+    ];
+
+    let currentFilter = 'Semua';
+    let showAllProjects = false;
+
+    // ---------- 3. RENDER SKILLS ----------
+    function renderSkills() {
+      const container = document.getElementById('skills-grid');
+      if (!container) return;
+      container.innerHTML = skillsData.map(skill => `
+        <div class="bg-white border border-amber-100/90 rounded-2xl p-4 sm:p-5 flex flex-col items-center justify-center gap-2.5 shadow-card hover:-translate-y-1 hover:border-brand-500/60 transition-all">
+          <i class="${skill.icon} ${skill.color} text-3xl sm:text-4xl"></i>
+          <span class="text-xs sm:text-sm font-semibold text-ink-900 text-center">${skill.name}</span>
+        </div>
+      `).join('');
+    }
+
+    // ---------- 4. RENDER PROJECTS ----------
+    const projectImages = [
+      '/assets/img/project/defi.png',
+      '/assets/img/project/launchpad.png',
+      '/assets/img/project/nft.png',
+      '/assets/img/project/portofolio-tracker.png',
+      '/assets/img/project/Server Infrastructure.png',
+      '/assets/img/project/ffth.png',
+      '/assets/img/project/smart-contract.png',
+      '/assets/img/project/erp.png',
+      '/assets/img/project/e-learning.png',
+      '/assets/img/project/e-trashbank.png',
+      '/assets/img/project/shafa-store.png',
+      '/assets/img/project/mantra-jaya.png',
+      '/assets/img/project/aiwe.png',
+      '/assets/img/project/demei.png',
+      '/assets/img/project/ea.png'
+    ];
+
+    function renderProjects() {
+      const container = document.getElementById('projects-grid');
+      const toggleBtn = document.getElementById('toggle-all-projects');
+      const toggleText = document.getElementById('toggle-all-text');
+      if (!container) return;
+
+      const filtered = currentFilter === 'Semua'
+        ? projectsData
+        : projectsData.filter(p => p.category === currentFilter);
+
+      const visibleList = showAllProjects ? filtered : filtered.slice(0, 6);
+
+      // Update toggle button visibility & text
+      if (filtered.length <= 6) {
+        toggleBtn.classList.add('hidden');
+      } else {
+        toggleBtn.classList.remove('hidden');
+        toggleText.textContent = showAllProjects
+          ? 'Tampilkan Lebih Sedikit'
+          : `View All Projects (${filtered.length})`;
+      }
+
+      container.innerHTML = visibleList.map((project, idx) => {
+        const realIndex = projectsData.indexOf(project);
+        const thumb = projectImages[realIndex] || '';
+        return `
+          <article class="group bg-white rounded-3xl border border-amber-100/90 overflow-hidden shadow-card hover:shadow-soft hover:-translate-y-1 transition-all flex flex-col">
+            <!-- Project Thumbnail -->
+            <div class="relative h-44 bg-cream-100 overflow-hidden">
+              <img src="${thumb}" alt="${project.title}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" />
+              <div class="absolute inset-0 bg-gradient-to-t from-ink-900/50 via-transparent to-transparent"></div>
+              <span class="absolute top-3 right-3 text-[11px] font-bold bg-brand-500 text-ink-900 px-2.5 py-0.5 rounded-full shadow-sm">${project.badge}</span>
+            </div>
+
+            <!-- Card Body -->
+            <div class="p-5 flex-1 flex flex-col">
+              <h3 class="font-display font-bold text-lg text-ink-900 mb-2 group-hover:text-brand-600 transition-colors">${project.title}</h3>
+              <p class="text-xs sm:text-sm text-ink-600 leading-relaxed mb-4 flex-1">${project.desc}</p>
+
+              <div class="flex flex-wrap gap-1.5 mb-4">
+                ${project.tags.map(tag => `<span class="text-[11px] font-medium bg-cream-100 text-ink-900 px-2.5 py-1 rounded-full">${tag}</span>`).join('')}
+              </div>
+
+              <button onclick="openProjectModal(${realIndex})" class="w-full py-2.5 rounded-full bg-cream-100 hover:bg-brand-500 text-ink-900 font-semibold text-xs sm:text-sm transition-colors cursor-pointer">
+                Lihat Detail <i class="fa-solid fa-arrow-right ml-1 text-[11px]"></i>
+              </button>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function filterProjects(category) {
+      currentFilter = category;
+      showAllProjects = false;
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        const isActive = btn.dataset.filter === category;
+        btn.className = isActive
+          ? 'filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-ink-900 text-white transition-all cursor-pointer'
+          : 'filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-white text-ink-600 border border-amber-200/70 hover:bg-cream-100 transition-all cursor-pointer';
+      });
+      renderProjects();
+    }
+
+    function toggleShowAllProjects() {
+      showAllProjects = !showAllProjects;
+      renderProjects();
+    }
+
+    // ---------- 5. JOURNEY TABS (Pengalaman / Pendidikan / Sertifikasi) ----------
+    function switchJourneyTab(tabName) {
+      document.querySelectorAll('.journey-panel').forEach(panel => panel.classList.add('hidden'));
+      const activePanel = document.getElementById(`panel-${tabName}`);
+      if (activePanel) activePanel.classList.remove('hidden');
+
+      document.querySelectorAll('.journey-tab').forEach(btn => {
+        btn.className = 'journey-tab px-4 py-2 rounded-full text-xs sm:text-sm font-semibold text-ink-600 hover:text-ink-900 transition-all cursor-pointer';
+      });
+      const activeBtn = document.getElementById(`tab-${tabName}`);
+      if (activeBtn) {
+        activeBtn.className = 'journey-tab px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-brand-500 text-ink-900 transition-all cursor-pointer';
+      }
+    }
+
+    // ---------- 6. MODALS & TOAST HELPERS ----------
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      const toastMsg = document.getElementById('toast-message');
+      toastMsg.textContent = msg;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 3000);
+    }
+
+    function copyEmail() {
+      const email = 'aceptriana.id@proton.me';
+      try {
+        const tempInput = document.createElement('textarea');
+        tempInput.value = email;
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        document.execCommand('copy');
+        document.body.removeChild(tempInput);
+        showToast('Email disalin: ' + email);
+      } catch (e) {
+        showToast('Email: ' + email);
+      }
+    }
+
+    function openProjectModal(index) {
+      const p = projectsData[index];
+      if (!p) return;
+      document.getElementById('modal-category').textContent = p.badge;
+      document.getElementById('modal-title').textContent = p.title;
+      document.getElementById('modal-desc').textContent = p.desc;
+      document.getElementById('modal-tags').innerHTML = p.tags
+        .map(t => `<span class="text-xs font-semibold bg-cream-100 text-ink-900 px-3 py-1 rounded-full border border-amber-200/70">${t}</span>`)
+        .join('');
+      document.getElementById('project-modal').classList.remove('hidden');
+    }
+
+    function closeProjectModal() {
+      document.getElementById('project-modal').classList.add('hidden');
+    }
+
+    function openContactModal() {
+      document.getElementById('contact-modal').classList.remove('hidden');
+    }
+
+    function closeContactModal() {
+      document.getElementById('contact-modal').classList.add('hidden');
+    }
+
+    function openCVModal() {
+      document.getElementById('cv-modal').classList.remove('hidden');
+    }
+
+    function closeCVModal() {
+      document.getElementById('cv-modal').classList.add('hidden');
+    }
+
+    function handleContactSubmit(e) {
+      e.preventDefault();
+      const name = document.getElementById('sender-name').value.trim();
+      closeContactModal();
+      e.target.reset();
+      showToast(`Terima kasih ${name}! Pesan Anda telah siap dikirim.`);
+    }
+
+    // ---------- 7. MOBILE DRAWER & SCROLLSPY ----------
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const drawer = document.getElementById('mobile-drawer');
+    const menuIcon = document.getElementById('menu-icon');
+
+    menuBtn.addEventListener('click', () => {
+      const isOpen = !drawer.classList.contains('hidden');
+      drawer.classList.toggle('hidden');
+      menuIcon.className = isOpen ? 'fa-solid fa-bars text-lg' : 'fa-solid fa-xmark text-lg';
+    });
+
+    document.querySelectorAll('.mobile-drawer-link').forEach(link => {
+      link.addEventListener('click', () => {
+        drawer.classList.add('hidden');
+        menuIcon.className = 'fa-solid fa-bars text-lg';
+      });
+    });
+
+    // Close modals when clicking backdrop
+    ['project-modal', 'contact-modal', 'cv-modal'].forEach(id => {
+      const el = document.getElementById(id);
+      el.addEventListener('click', (e) => {
+        if (e.target === el) el.classList.add('hidden');
+      });
+    });
+
+    // Scrollspy for Desktop Pill Nav & Mobile Bottom Nav
+    const sections = ['home', 'about', 'skills', 'projects', 'experience', 'contact'];
+    window.addEventListener('scroll', () => {
+      let current = 'home';
+      const scrollY = window.scrollY + 140;
+      sections.forEach(secId => {
+        const sec = document.getElementById(secId);
+        if (sec && sec.offsetTop <= scrollY) current = secId;
+      });
+
+      // Desktop nav highlight
+      document.querySelectorAll('.nav-link').forEach(link => {
+        const active = link.dataset.nav === current;
+        link.className = active
+          ? 'nav-link px-4 py-1.5 rounded-full text-sm font-semibold bg-brand-500 text-ink-900 transition-all'
+          : 'nav-link px-4 py-1.5 rounded-full text-sm font-medium text-ink-600 hover:text-ink-900 hover:bg-cream-100 transition-all';
+      });
+
+      // Mobile bottom nav highlight
+      const mobileCurrent = current === 'experience' ? 'about' : current;
+      document.querySelectorAll('.mobile-nav-link').forEach(link => {
+        const active = link.dataset.mobileNav === mobileCurrent;
+        link.className = active
+          ? 'mobile-nav-link flex flex-col items-center gap-1 py-1 text-brand-400 transition-colors'
+          : 'mobile-nav-link flex flex-col items-center gap-1 py-1 text-neutral-400 hover:text-white transition-colors';
+      });
+    });
+
+    // Initialize immediately
+    renderSkills();
+    renderProjects();
+  </script>
+  <script src="/layout/load.js"></script>
 </body>
+
 </html>

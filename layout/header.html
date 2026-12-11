@@ -1,58 +1,41 @@
-<div class="fixed top-6 md:top-8 left-0 w-full z-50 flex justify-center px-4 md:px-6 pointer-events-none">
-    <header class="w-full max-w-7xl glass-panel border border-white/10 transition-all duration-300 rounded-full shadow-2xl pointer-events-auto" id="header">
-        <div class="px-6 md:px-8 py-3 flex justify-between items-center">
-            <a href="#" class="text-xl md:text-2xl font-bold tracking-tighter text-white">
-                Acep Triana<span class="text-primary">.</span>
-            </a>
-            <nav class="hidden md:flex items-center space-x-8">
-                <a href="/" class="text-white font-medium hover:text-primary transition-colors pb-1 border-b-2 border-primary">Beranda</a>
-                <a href="/tentang" class="text-textSecondary hover:text-white transition-colors">Tentang</a>
-                <a href="/proyek" class="text-textSecondary hover:text-white transition-colors">Proyek</a>
-                <a href="/artikel" class="text-textSecondary hover:text-white transition-colors">Artikel</a>
-            </nav>
-            <div class="flex items-center space-x-3">
-                <button class="btn-connect-wallet flex items-center space-x-2 bg-primary hover:bg-primaryHover text-white px-3 md:px-5 py-2 md:py-2.5 rounded-full font-medium transition-colors shadow-lg shadow-primary/25 border border-primary/30 text-sm md:text-base">
-                    <img src="/assets/img/MetaMask-icon-fox.svg" alt="Metamask" class="w-4 h-4 md:w-5 md:h-5 wallet-icon object-contain" />
-                    <span class="wallet-text hidden sm:inline">Connect Metamask</span>
-                    <span class="wallet-text inline sm:hidden">Connect</span>
-                </button>
-            </div>
-        </div>
+<!-- ==================== DESKTOP & MOBILE TOP NAVBAR ==================== -->
+<header id="navbar" class="sticky top-0 z-40 w-full transition-all duration-300 bg-cream-100/85 backdrop-blur-md border-b border-amber-100/70">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-18 py-3.5 flex items-center justify-between">
 
-        <div id="web3-toast" class="absolute top-24 right-4 bg-gradient-to-r from-green-500/90 to-emerald-600/90 backdrop-blur-md border border-green-400/50 text-white px-4 md:px-6 py-4 rounded-xl shadow-2xl shadow-green-500/20 transform transition-all duration-500 translate-x-[150%] opacity-0 flex items-center space-x-4 z-50 pointer-events-none">
-            <div class="bg-white/20 p-2 rounded-full">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
-            </div>
-            <div>
-                <h4 class="font-bold">Wallet Connected!</h4>
-                <p class="text-sm text-green-100">+100 ACEP Tokens Airdrop 🎉</p>
-            </div>
-        </div>
-    </header>
-</div>
+    <!-- Brand Logo -->
+    <a href="/" class="flex items-center gap-2.5 group focus:outline-none">
+  
+      <span class="font-display font-extrabold text-xl tracking-tight text-ink-900">
+        Acep<span class="text-brand-600">Triana</span>
+      </span>
+    </a>
 
-    <!-- Bottom Navbar for Mobile -->
-    <nav class="md:hidden fixed bottom-0 left-0 w-full z-50 glass-panel border-t border-white/5 rounded-t-xl pb-safe">
-        <div class="flex justify-between items-center py-2.5 px-6">
-            <a href="/" class="nav-mobile-link flex items-center justify-center text-textSecondary transition-colors w-12 h-10" data-path="/">
-                <i data-lucide="home" class="w-[20px] h-[20px]"></i>
-            </a>
-            <a href="/tentang" class="nav-mobile-link flex items-center justify-center text-textSecondary transition-colors w-12 h-10" data-path="/tentang">
-                <i data-lucide="user" class="w-[20px] h-[20px]"></i>
-            </a>
-            
-            <!-- Center Terminal Button -->
-            <div class="flex items-center justify-center w-12 h-10">
-                <a href="/terminal" class="nav-mobile-link flex items-center justify-center text-textSecondary hover:text-white transition-transform transform hover:scale-110 -translate-y-1" data-path="/terminal">
-                    <i data-lucide="code" class="w-[24px] h-[24px]"></i>
-                </a>
-            </div>
-
-            <a href="/proyek" class="nav-mobile-link flex items-center justify-center text-textSecondary transition-colors w-12 h-10" data-path="/proyek">
-                <i data-lucide="folder" class="w-[20px] h-[20px]"></i>
-            </a>
-            <a href="/artikel" class="nav-mobile-link flex items-center justify-center text-textSecondary transition-colors w-12 h-10" data-path="/artikel">
-                <i data-lucide="file-text" class="w-[20px] h-[20px]"></i>
-            </a>
-        </div>
+    <!-- Desktop Pill Navigation -->
+    <nav aria-label="Navigasi Utama" class="hidden md:flex items-center gap-1 bg-white/90 border border-amber-200/60 rounded-full p-1.5 shadow-sm">
+      <a href="/" data-nav="/" class="nav-link px-3.5 py-1.5 rounded-full text-sm font-medium text-ink-600 hover:text-ink-900 hover:bg-cream-100 transition-all">Home</a>
+      <a href="/tentang.html" data-nav="/tentang" class="nav-link px-3.5 py-1.5 rounded-full text-sm font-medium text-ink-600 hover:text-ink-900 hover:bg-cream-100 transition-all">Tentang</a>
+      <a href="/pendidikan.html" data-nav="/pendidikan" class="nav-link px-3.5 py-1.5 rounded-full text-sm font-medium text-ink-600 hover:text-ink-900 hover:bg-cream-100 transition-all">Pendidikan</a>
+      <a href="/sertifikat.html" data-nav="/sertifikat" class="nav-link px-3.5 py-1.5 rounded-full text-sm font-medium text-ink-600 hover:text-ink-900 hover:bg-cream-100 transition-all">Sertifikat</a>
+      <a href="/proyek.html" data-nav="/proyek" class="nav-link px-3.5 py-1.5 rounded-full text-sm font-medium text-ink-600 hover:text-ink-900 hover:bg-cream-100 transition-all">Proyek</a>
     </nav>
+
+    <!-- Desktop Right Spacer (keeps pill nav centered) -->
+    <div class="hidden md:flex items-center w-28"></div>
+
+    <!-- Mobile Top Right Action -->
+    <div class="flex md:hidden items-center">
+      <button id="mobile-menu-btn" aria-label="Toggle Menu" class="w-9 h-9 rounded-full bg-white border border-amber-200/80 text-ink-900 flex items-center justify-center shadow-sm cursor-pointer">
+        <i class="fa-solid fa-bars text-sm"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Dropdown Menu -->
+  <div id="mobile-menu" class="hidden md:hidden border-t border-amber-100 bg-white/95 backdrop-blur-md px-4 py-3 space-y-1">
+    <a href="/" data-nav="/" class="mobile-nav-link block px-4 py-2 rounded-xl text-sm font-medium text-ink-600 hover:bg-cream-100">Home</a>
+    <a href="/tentang.html" data-nav="/tentang" class="mobile-nav-link block px-4 py-2 rounded-xl text-sm font-medium text-ink-600 hover:bg-cream-100">Tentang</a>
+    <a href="/pendidikan.html" data-nav="/pendidikan" class="mobile-nav-link block px-4 py-2 rounded-xl text-sm font-medium text-ink-600 hover:bg-cream-100">Pendidikan</a>
+    <a href="/sertifikat.html" data-nav="/sertifikat" class="mobile-nav-link block px-4 py-2 rounded-xl text-sm font-medium text-ink-600 hover:bg-cream-100">Sertifikat</a>
+    <a href="/proyek.html" data-nav="/proyek" class="mobile-nav-link block px-4 py-2 rounded-xl text-sm font-medium text-ink-600 hover:bg-cream-100">Proyek</a>
+  </div>
+</header>

@@ -6,6 +6,7 @@
     <title>Acep Triana - Portofolio | IT & Web3 Developer</title>
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
     <link rel="stylesheet" href="/assets/css/index.css">
     <style>
         /* Custom modal styles for image preview */
@@ -46,14 +47,15 @@
     <meta property="twitter:title" content="Acep Triana - Portofolio | IT & Web3 Developer">
     <meta property="twitter:description" content="Daftar sertifikasi profesional IT (termasuk RHCSA) dan penghargaan yang diraih oleh Acep Triana.">
     <meta property="twitter:image" content="https://www.aceptriana.my.id/assets/img/sertifikat/${cert.img}">
+  <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg" />
 </head>
-<body class="bg-background text-textPrimary font-sans antialiased overflow-x-hidden selection:bg-primary/30 selection:text-white">
+<body class="bg-cream-50 text-ink-900 font-sans antialiased selection:bg-brand-500 selection:text-ink-900 overflow-x-hidden pb-24 md:pb-0">
     <div id="header-placeholder"></div>
-    <main class="pt-24 md:pt-28 pb-20 min-h-screen relative">
+    <main class="pt-12 md:pt-16">
         <div class="container mx-auto px-4 md:px-6 relative z-10">
             <div class="text-center mb-16" data-aos="fade-up">
-                <h1 class="text-4xl md:text-5xl font-bold text-white mb-4">Sertifikat & <span class="text-gradient">Penghargaan</span></h1>
-                <p class="text-textSecondary text-lg max-w-2xl mx-auto">Koleksi sertifikasi profesional, partisipasi program, dan penghargaan yang saya raih selama perjalanan karir dan studi.</p>
+                <h1 class="text-4xl md:text-5xl font-bold text-ink-900 mb-4">Sertifikat & <span class="text-gradient">Penghargaan</span></h1>
+                <p class="text-ink-600 text-lg max-w-2xl mx-auto">Koleksi sertifikasi profesional, partisipasi program, dan penghargaan yang saya raih selama perjalanan karir dan studi.</p>
             </div>
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6" id="cert-grid">
             </div>
@@ -61,11 +63,11 @@
     </main>
     <div id="footer-placeholder"></div>
     <div id="img-modal" class="hidden fixed inset-0 z-[100] bg-black/90 backdrop-blur-sm items-center justify-center p-4">
-        <button id="close-modal" class="absolute top-6 right-6 text-white hover:text-primary transition-colors glass-panel p-2 rounded-full">
+        <button id="close-modal" class="absolute top-6 right-6 text-white hover:text-primary transition-colors bg-white border border-amber-200/60 shadow-card p-2 rounded-full">
             <i data-lucide="x" class="w-6 h-6"></i>
         </button>
         <div class="max-w-5xl w-full max-h-[90vh] flex items-center justify-center relative">
-            <img id="modal-img" src="" alt="Sertifikat" class="max-w-full max-h-[85vh] object-contain rounded-lg shadow-2xl border border-white/10">
+            <img id="modal-img" src="" alt="Sertifikat" class="max-w-full max-h-[85vh] object-contain rounded-lg shadow-2xl border border-amber-200/70">
             <div id="modal-caption" class="absolute -bottom-10 left-0 w-full text-center text-white font-medium text-lg"></div>
         </div>
     </div>
@@ -95,7 +97,7 @@
             certData.forEach((cert, index) => {
                 const delay = (index % 4) * 100; // Staggered animation
                 const card = `
-                    <div class="glass-panel rounded-2xl overflow-hidden border border-white/10 group hover:border-primary/50 transition-all duration-300 flex flex-col cursor-pointer" 
+                    <div class="bg-white border border-amber-200/60 shadow-card rounded-2xl overflow-hidden border border-amber-200/70 group hover:border-primary/50 transition-all duration-300 flex flex-col cursor-pointer" 
                          data-aos="fade-up" data-aos-delay="${delay}"
                          onclick="openModal('assets/img/sertifikat/${cert.img}', '${cert.title}')">
                         <div class="relative h-56 overflow-hidden bg-white/5 p-4 flex items-center justify-center">
@@ -107,8 +109,8 @@
                                 </div>
                             </div>
                         </div>
-                        <div class="p-5 border-t border-white/5 flex-grow flex items-center">
-                            <h3 class="text-sm md:text-base font-semibold text-white group-hover:text-primary transition-colors line-clamp-2">
+                        <div class="p-5 border-t border-amber-100 flex-grow flex items-center">
+                            <h3 class="text-sm md:text-base font-semibold text-ink-900 group-hover:text-primary transition-colors line-clamp-2">
                                 ${cert.title}
                             </h3>
                         </div>

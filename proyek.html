@@ -6,6 +6,7 @@
     <title>Proyek - Acep Triana | IT & Web3 Developer</title>
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
     <link rel="stylesheet" href="/assets/css/index.css">
     <link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32x32.png">
@@ -25,331 +26,322 @@
     <meta property="twitter:title" content="Proyek - Acep Triana | IT & Web3 Developer">
     <meta property="twitter:description" content="Daftar proyek IT, Web3, Smart Contract, dan Web Development yang telah dikerjakan oleh Acep Triana.">
     <meta property="twitter:image" content="https://www.aceptriana.my.id/assets/img/project/defi.png">
+  <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg" />
 </head>
-<body class="bg-background text-textPrimary font-sans antialiased overflow-x-hidden selection:bg-primary/30 selection:text-white">
+<body class="bg-cream-50 text-ink-900 font-sans antialiased selection:bg-brand-500 selection:text-ink-900 overflow-x-hidden pb-24 md:pb-0">
     <div id="header-placeholder"></div>
-    <main class="pt-24 md:pt-28">
-<section id="projects" class="container mx-auto px-4 md:px-6 py-12 md:py-16 lg:py-20" data-aos="fade-up">
-            <div class="flex justify-between items-end mb-10">
-                <div>
-                    <h4 class="text-primary font-semibold tracking-wider text-sm uppercase mb-2">Proyek Unggulan</h4>
-                    <h2 class="text-3xl md:text-4xl font-bold text-white">Beberapa Proyek Terbaru</h2>
-                </div>
-                <a href="#" class="hidden md:flex items-center space-x-2 text-textSecondary hover:text-white transition-colors glass-panel px-4 py-2 rounded-lg border border-white/10">
-                    <span class="text-sm">Lihat Semua Proyek</span>
-                    <i data-lucide="arrow-right" class="w-4 h-4"></i>
-                </a>
-            </div>
-            <div class="mb-12" data-aos="fade-up">
+    <main class="pt-12 md:pt-16">
+<section id="projects" class="container mx-auto px-4 md:px-6 py-8 md:py-12" data-aos="fade-up">
+            <div class="text-center max-w-3xl mx-auto mb-12"><h1 class="text-3xl md:text-5xl font-bold text-ink-900 mb-4">Proyek <span class="text-gradient">Unggulan</span></h1><p class="text-ink-600 text-base md:text-lg">Kumpulan proyek infrastruktur server, aplikasi full-stack, dan ekosistem Web3 yang telah saya bangun.</p></div><div class="mb-12" data-aos="fade-up">
                 <div class="max-w-md mx-auto mb-8">
                     <div class="relative">
-                        <input type="text" id="search-project" class="w-full bg-surface2 border border-white/10 rounded-full px-5 py-3 pl-12 text-white focus:outline-none focus:border-primary transition-colors shadow-lg shadow-black/20" placeholder="Cari proyek... (contoh: Web3, React, API)">
-                        <i data-lucide="search" class="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-textSecondary"></i>
+                        <input type="text" id="search-project" class="w-full bg-white border border-amber-200/70 rounded-full px-5 py-3 pl-12 text-ink-900 focus:outline-none focus:border-primary transition-colors shadow-card" placeholder="Cari proyek... (contoh: Web3, React, API)">
+                        <i data-lucide="search" class="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-ink-600"></i>
                     </div>
                 </div>
                 <div class="flex flex-wrap items-center justify-start md:justify-center gap-4">
-                    <button class="filter-btn active px-4 md:px-6 py-2 rounded-full glass-panel border border-primary text-white text-sm font-medium transition-colors" data-filter="all">Semua</button>
-                    <button class="filter-btn px-4 md:px-6 py-2 rounded-full glass-panel border border-transparent hover:border-primary/50 text-textSecondary hover:text-white text-sm font-medium transition-colors" data-filter="web3">Web3 & Crypto</button>
-                    <button class="filter-btn px-4 md:px-6 py-2 rounded-full glass-panel border border-transparent hover:border-primary/50 text-textSecondary hover:text-white text-sm font-medium transition-colors" data-filter="web">Web & Apps</button>
-                    <button class="filter-btn px-4 md:px-6 py-2 rounded-full glass-panel border border-transparent hover:border-primary/50 text-textSecondary hover:text-white text-sm font-medium transition-colors" data-filter="sysadmin">System & Server</button>
-                    <button class="filter-btn px-4 md:px-6 py-2 rounded-full glass-panel border border-transparent hover:border-primary/50 text-textSecondary hover:text-white text-sm font-medium transition-colors" data-filter="other">Lainnya</button>
+                    <button class="filter-btn active px-4 md:px-6 py-2 rounded-full bg-brand-500 text-ink-900 text-sm font-semibold shadow-sm transition-colors" data-filter="all">Semua</button>
+                    <button class="filter-btn px-4 md:px-6 py-2 rounded-full bg-white border border-amber-200/60 shadow-card border border-transparent hover:border-primary/50 text-ink-600 hover:text-ink-900 hover:bg-cream-100 text-sm font-medium transition-colors" data-filter="web3">Web3 & Crypto</button>
+                    <button class="filter-btn px-4 md:px-6 py-2 rounded-full bg-white border border-amber-200/60 shadow-card border border-transparent hover:border-primary/50 text-ink-600 hover:text-ink-900 hover:bg-cream-100 text-sm font-medium transition-colors" data-filter="web">Web & Apps</button>
+                    <button class="filter-btn px-4 md:px-6 py-2 rounded-full bg-white border border-amber-200/60 shadow-card border border-transparent hover:border-primary/50 text-ink-600 hover:text-ink-900 hover:bg-cream-100 text-sm font-medium transition-colors" data-filter="sysadmin">System & Server</button>
+                    <button class="filter-btn px-4 md:px-6 py-2 rounded-full bg-white border border-amber-200/60 shadow-card border border-transparent hover:border-primary/50 text-ink-600 hover:text-ink-900 hover:bg-cream-100 text-sm font-medium transition-colors" data-filter="other">Lainnya</button>
                 </div>
             </div>
            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                <div class="project-card transition-all duration-500 glass-panel rounded-2xl overflow-hidden border border-white/10 group hover:border-primary/50" data-category="web3">
+                <div class="project-card flex flex-col transition-all duration-500 bg-white border border-amber-200/60 shadow-card rounded-2xl overflow-hidden border border-amber-200/70 group hover:border-primary/50" data-category="web3">
                     <div class="relative h-48 overflow-hidden">
                         <img src="/assets/img/project/defi.png" alt="AcepFi - Web3 DeFi App" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
                         <div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent opacity-80"></div>
                         <div class="absolute bottom-4 left-4 flex flex-wrap gap-2">
-                            <span class="px-2 py-1 bg-surface2 border border-white/10 rounded text-xs text-textSecondary">Next.js</span><span class="px-2 py-1 bg-surface2 border border-white/10 rounded text-xs text-textSecondary">Solidity</span><span class="px-2 py-1 bg-surface2 border border-white/10 rounded text-xs text-textSecondary">Web3.js</span><span class="px-2 py-1 bg-surface2 border border-white/10 rounded text-xs text-textSecondary">Tailwind CSS</span>
+                            <span class="px-2 py-1 bg-cream-100 border border-amber-200/70 rounded text-xs text-ink-600">Next.js</span><span class="px-2 py-1 bg-cream-100 border border-amber-200/70 rounded text-xs text-ink-600">Solidity</span><span class="px-2 py-1 bg-cream-100 border border-amber-200/70 rounded text-xs text-ink-600">Web3.js</span><span class="px-2 py-1 bg-cream-100 border border-amber-200/70 rounded text-xs text-ink-600">Tailwind CSS</span>
                         </div>
                     </div>
                     <div class="p-6 flex flex-col h-[calc(100%-12rem)]">
                         <div class="flex justify-between items-start mb-2">
-                            <h3 class="text-lg font-bold text-white line-clamp-1">AcepFi - Web3 DeFi App</h3>
+                            <h3 class="text-lg font-bold text-ink-900 line-clamp-1">AcepFi - Web3 DeFi App</h3>
                         </div>
                         <span class="text-xs text-primary font-medium mb-3 block">Web3 / DeFi</span>
-                        <p class="text-textSecondary text-sm mb-6 flex-grow line-clamp-3">Aplikasi keuangan terdesentralisasi yang menyediakan fitur swap token, penyediaan likuiditas (pools), dan yield farming di blockchain.</p>
+                        <p class="text-ink-600 text-sm mb-6 flex-grow line-clamp-3">Aplikasi keuangan terdesentralisasi yang menyediakan fitur swap token, penyediaan likuiditas (pools), dan yield farming di blockchain.</p>
                         <a href="/projects/acepfi" class="inline-flex items-center space-x-2 text-primary hover:text-primaryHover transition-colors text-sm font-medium mt-auto">
                             <span>Lihat Detail</span>
                             <i data-lucide="arrow-right" class="w-4 h-4"></i>
                         </a>
                     </div>
                 </div>
-                <div class="project-card transition-all duration-500 glass-panel rounded-2xl overflow-hidden border border-white/10 group hover:border-primary/50" data-category="web3">
+                <div class="project-card flex flex-col transition-all duration-500 bg-white border border-amber-200/60 shadow-card rounded-2xl overflow-hidden border border-amber-200/70 group hover:border-primary/50" data-category="web3">
                     <div class="relative h-48 overflow-hidden">
                         <img src="/assets/img/project/launchpad.png" alt="Token Launchpad" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
                         <div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent opacity-80"></div>
                         <div class="absolute bottom-4 left-4 flex flex-wrap gap-2">
-                            <span class="px-2 py-1 bg-surface2 border border-white/10 rounded text-xs text-textSecondary">React</span><span class="px-2 py-1 bg-surface2 border border-white/10 rounded text-xs text-textSecondary">Solidity</span><span class="px-2 py-1 bg-surface2 border border-white/10 rounded text-xs text-textSecondary">Ethers.js</span><span class="px-2 py-1 bg-surface2 border border-white/10 rounded text-xs text-textSecondary">Hardhat</span>
+                            <span class="px-2 py-1 bg-cream-100 border border-amber-200/70 rounded text-xs text-ink-600">React</span><span class="px-2 py-1 bg-cream-100 border border-amber-200/70 rounded text-xs text-ink-600">Solidity</span><span class="px-2 py-1 bg-cream-100 border border-amber-200/70 rounded text-xs text-ink-600">Ethers.js</span><span class="px-2 py-1 bg-cream-100 border border-amber-200/70 rounded text-xs text-ink-600">Hardhat</span>
                         </div>
                     </div>
                     <div class="p-6 flex flex-col h-[calc(100%-12rem)]">
                         <div class="flex justify-between items-start mb-2">
-                            <h3 class="text-lg font-bold text-white line-clamp-1">Token Launchpad</h3>
+                            <h3 class="text-lg font-bold text-ink-900 line-clamp-1">Token Launchpad</h3>
                         </div>
                         <span class="text-xs text-primary font-medium mb-3 block">Web3 / DApp</span>
-                        <p class="text-textSecondary text-sm mb-6 flex-grow line-clamp-3">Launchpad terdesentralisasi untuk membuat dan meluncurkan token baru dengan fitur presale dan vesting.</p>
+                        <p class="text-ink-600 text-sm mb-6 flex-grow line-clamp-3">Launchpad terdesentralisasi untuk membuat dan meluncurkan token baru dengan fitur presale dan vesting.</p>
                         <a href="/projects/token-launchpad" class="inline-flex items-center space-x-2 text-primary hover:text-primaryHover transition-colors text-sm font-medium mt-auto">
                             <span>Lihat Detail</span>
                             <i data-lucide="arrow-right" class="w-4 h-4"></i>
                         </a>
                     </div>
                 </div>
-                <div class="project-card transition-all duration-500 glass-panel rounded-2xl overflow-hidden border border-white/10 group hover:border-primary/50" data-category="web3">
+                <div class="project-card flex flex-col transition-all duration-500 bg-white border border-amber-200/60 shadow-card rounded-2xl overflow-hidden border border-amber-200/70 group hover:border-primary/50" data-category="web3">
                     <div class="relative h-48 overflow-hidden">
                         <img src="/assets/img/project/nft.png" alt="NFT Marketplace" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
                         <div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent opacity-80"></div>
                         <div class="absolute bottom-4 left-4 flex flex-wrap gap-2">
-                            <span class="px-2 py-1 bg-surface2 border border-white/10 rounded text-xs text-textSecondary">Next.js</span><span class="px-2 py-1 bg-surface2 border border-white/10 rounded text-xs text-textSecondary">Solidity</span><span class="px-2 py-1 bg-surface2 border border-white/10 rounded text-xs text-textSecondary">IPFS</span><span class="px-2 py-1 bg-surface2 border border-white/10 rounded text-xs text-textSecondary">Polygon</span>
+                            <span class="px-2 py-1 bg-cream-100 border border-amber-200/70 rounded text-xs text-ink-600">Next.js</span><span class="px-2 py-1 bg-cream-100 border border-amber-200/70 rounded text-xs text-ink-600">Solidity</span><span class="px-2 py-1 bg-cream-100 border border-amber-200/70 rounded text-xs text-ink-600">IPFS</span><span class="px-2 py-1 bg-cream-100 border border-amber-200/70 rounded text-xs text-ink-600">Polygon</span>
                         </div>
                     </div>
                     <div class="p-6 flex flex-col h-[calc(100%-12rem)]">
                         <div class="flex justify-between items-start mb-2">
-                            <h3 class="text-lg font-bold text-white line-clamp-1">NFT Marketplace</h3>
+                            <h3 class="text-lg font-bold text-ink-900 line-clamp-1">NFT Marketplace</h3>
                         </div>
                         <span class="text-xs text-primary font-medium mb-3 block">Web3 / NFT</span>
-                        <p class="text-textSecondary text-sm mb-6 flex-grow line-clamp-3">Platform untuk mencetak (minting), membeli, dan menjual Token Non-Fungible dengan integrasi smart contract yang aman.</p>
+                        <p class="text-ink-600 text-sm mb-6 flex-grow line-clamp-3">Platform untuk mencetak (minting), membeli, dan menjual Token Non-Fungible dengan integrasi smart contract yang aman.</p>
                         <a href="/projects/nft-marketplace" class="inline-flex items-center space-x-2 text-primary hover:text-primaryHover transition-colors text-sm font-medium mt-auto">
                             <span>Lihat Detail</span>
                             <i data-lucide="arrow-right" class="w-4 h-4"></i>
                         </a>
                     </div>
                 </div>
-                <div class="project-card transition-all duration-500 glass-panel rounded-2xl overflow-hidden border border-white/10 group hover:border-primary/50" data-category="web3">
+                <div class="project-card flex flex-col transition-all duration-500 bg-white border border-amber-200/60 shadow-card rounded-2xl overflow-hidden border border-amber-200/70 group hover:border-primary/50" data-category="web3">
                     <div class="relative h-48 overflow-hidden">
                         <img src="/assets/img/project/portofolio-tracker.png" alt="Crypto Portfolio Tracker" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
                         <div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent opacity-80"></div>
                         <div class="absolute bottom-4 left-4 flex flex-wrap gap-2">
-                            <span class="px-2 py-1 bg-surface2 border border-white/10 rounded text-xs text-textSecondary">React</span><span class="px-2 py-1 bg-surface2 border border-white/10 rounded text-xs text-textSecondary">TypeScript</span><span class="px-2 py-1 bg-surface2 border border-white/10 rounded text-xs text-textSecondary">Chart.js</span><span class="px-2 py-1 bg-surface2 border border-white/10 rounded text-xs text-textSecondary">Web3 APIs</span>
+                            <span class="px-2 py-1 bg-cream-100 border border-amber-200/70 rounded text-xs text-ink-600">React</span><span class="px-2 py-1 bg-cream-100 border border-amber-200/70 rounded text-xs text-ink-600">TypeScript</span><span class="px-2 py-1 bg-cream-100 border border-amber-200/70 rounded text-xs text-ink-600">Chart.js</span><span class="px-2 py-1 bg-cream-100 border border-amber-200/70 rounded text-xs text-ink-600">Web3 APIs</span>
                         </div>
                     </div>
                     <div class="p-6 flex flex-col h-[calc(100%-12rem)]">
                         <div class="flex justify-between items-start mb-2">
-                            <h3 class="text-lg font-bold text-white line-clamp-1">Crypto Portfolio Tracker</h3>
+                            <h3 class="text-lg font-bold text-ink-900 line-clamp-1">Crypto Portfolio Tracker</h3>
                         </div>
                         <span class="text-xs text-primary font-medium mb-3 block">Web3 / Analytics</span>
-                        <p class="text-textSecondary text-sm mb-6 flex-grow line-clamp-3">Dashboard analitik untuk melacak aset cryptocurrency, saldo dompet, dan investasi DeFi di berbagai jaringan blockchain.</p>
+                        <p class="text-ink-600 text-sm mb-6 flex-grow line-clamp-3">Dashboard analitik untuk melacak aset cryptocurrency, saldo dompet, dan investasi DeFi di berbagai jaringan blockchain.</p>
                         <a href="/projects/crypto-portfolio-tracker" class="inline-flex items-center space-x-2 text-primary hover:text-primaryHover transition-colors text-sm font-medium mt-auto">
                             <span>Lihat Detail</span>
                             <i data-lucide="arrow-right" class="w-4 h-4"></i>
                         </a>
                     </div>
                 </div>
-                <div class="project-card transition-all duration-500 glass-panel rounded-2xl overflow-hidden border border-white/10 group hover:border-primary/50" data-category="web3">
+                <div class="project-card flex flex-col transition-all duration-500 bg-white border border-amber-200/60 shadow-card rounded-2xl overflow-hidden border border-amber-200/70 group hover:border-primary/50" data-category="web3">
                     <div class="relative h-48 overflow-hidden">
                         <img src="/assets/img/project/smart-contract.png" alt="Smart Contract USDT/WETH" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
                         <div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent opacity-80"></div>
                         <div class="absolute bottom-4 left-4 flex flex-wrap gap-2">
-                            <span class="px-2 py-1 bg-surface2 border border-white/10 rounded text-xs text-textSecondary">Solidity</span><span class="px-2 py-1 bg-surface2 border border-white/10 rounded text-xs text-textSecondary">Hardhat</span><span class="px-2 py-1 bg-surface2 border border-white/10 rounded text-xs text-textSecondary">OpenZeppelin</span>
+                            <span class="px-2 py-1 bg-cream-100 border border-amber-200/70 rounded text-xs text-ink-600">Solidity</span><span class="px-2 py-1 bg-cream-100 border border-amber-200/70 rounded text-xs text-ink-600">Hardhat</span><span class="px-2 py-1 bg-cream-100 border border-amber-200/70 rounded text-xs text-ink-600">OpenZeppelin</span>
                         </div>
                     </div>
                     <div class="p-6 flex flex-col h-[calc(100%-12rem)]">
                         <div class="flex justify-between items-start mb-2">
-                            <h3 class="text-lg font-bold text-white line-clamp-1">Smart Contract USDT/WETH</h3>
+                            <h3 class="text-lg font-bold text-ink-900 line-clamp-1">Smart Contract USDT/WETH</h3>
                         </div>
                         <span class="text-xs text-primary font-medium mb-3 block">Smart Contracts</span>
-                        <p class="text-textSecondary text-sm mb-6 flex-grow line-clamp-3">Smart contract pertukaran token terdesentralisasi untuk perdagangan USDT dan WETH di blockchain Ethereum dengan manajemen pool yang aman.</p>
+                        <p class="text-ink-600 text-sm mb-6 flex-grow line-clamp-3">Smart contract pertukaran token terdesentralisasi untuk perdagangan USDT dan WETH di blockchain Ethereum dengan manajemen pool yang aman.</p>
                         <a href="/projects/smart-contract-usdt-weth" class="inline-flex items-center space-x-2 text-primary hover:text-primaryHover transition-colors text-sm font-medium mt-auto">
                             <span>Lihat Detail</span>
                             <i data-lucide="arrow-right" class="w-4 h-4"></i>
                         </a>
                     </div>
                 </div>
-                <div class="project-card transition-all duration-500 glass-panel rounded-2xl overflow-hidden border border-white/10 group hover:border-primary/50" data-category="web">
+                <div class="project-card flex flex-col transition-all duration-500 bg-white border border-amber-200/60 shadow-card rounded-2xl overflow-hidden border border-amber-200/70 group hover:border-primary/50" data-category="web">
                     <div class="relative h-48 overflow-hidden">
                         <img src="/assets/img/project/e-trashbank.png" alt="E-Trashbank" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
                         <div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent opacity-80"></div>
                         <div class="absolute bottom-4 left-4 flex flex-wrap gap-2">
-                            <span class="px-2 py-1 bg-surface2 border border-white/10 rounded text-xs text-textSecondary">PHP</span><span class="px-2 py-1 bg-surface2 border border-white/10 rounded text-xs text-textSecondary">MySQL</span><span class="px-2 py-1 bg-surface2 border border-white/10 rounded text-xs text-textSecondary">Bootstrap</span>
+                            <span class="px-2 py-1 bg-cream-100 border border-amber-200/70 rounded text-xs text-ink-600">PHP</span><span class="px-2 py-1 bg-cream-100 border border-amber-200/70 rounded text-xs text-ink-600">MySQL</span><span class="px-2 py-1 bg-cream-100 border border-amber-200/70 rounded text-xs text-ink-600">Bootstrap</span>
                         </div>
                     </div>
                     <div class="p-6 flex flex-col h-[calc(100%-12rem)]">
                         <div class="flex justify-between items-start mb-2">
-                            <h3 class="text-lg font-bold text-white line-clamp-1">E-Trashbank</h3>
+                            <h3 class="text-lg font-bold text-ink-900 line-clamp-1">E-Trashbank</h3>
                         </div>
                         <span class="text-xs text-primary font-medium mb-3 block">Web Development</span>
-                        <p class="text-textSecondary text-sm mb-6 flex-grow line-clamp-3">Sistem pengelolaan sampah digital yang mengubah sampah menjadi tabungan rupiah. Dikembangkan dalam program PPK Ormawa HIMA SI UNIKU.</p>
+                        <p class="text-ink-600 text-sm mb-6 flex-grow line-clamp-3">Sistem pengelolaan sampah digital yang mengubah sampah menjadi tabungan rupiah. Dikembangkan dalam program PPK Ormawa HIMA SI UNIKU.</p>
                         <a href="/projects/e-trashbank" class="inline-flex items-center space-x-2 text-primary hover:text-primaryHover transition-colors text-sm font-medium mt-auto">
                             <span>Lihat Detail</span>
                             <i data-lucide="arrow-right" class="w-4 h-4"></i>
                         </a>
                     </div>
                 </div>
-                <div class="project-card transition-all duration-500 glass-panel rounded-2xl overflow-hidden border border-white/10 group hover:border-primary/50" data-category="sysadmin">
+                <div class="project-card flex flex-col transition-all duration-500 bg-white border border-amber-200/60 shadow-card rounded-2xl overflow-hidden border border-amber-200/70 group hover:border-primary/50" data-category="sysadmin">
                     <div class="relative h-48 overflow-hidden">
                         <img src="/assets/img/project/Server Infrastructure.png" alt="Server Infrastructure" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
                         <div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent opacity-80"></div>
                         <div class="absolute bottom-4 left-4 flex flex-wrap gap-2">
-                            <span class="px-2 py-1 bg-surface2 border border-white/10 rounded text-xs text-textSecondary">Linux</span><span class="px-2 py-1 bg-surface2 border border-white/10 rounded text-xs text-textSecondary">RHEL</span><span class="px-2 py-1 bg-surface2 border border-white/10 rounded text-xs text-textSecondary">Ansible</span>
+                            <span class="px-2 py-1 bg-cream-100 border border-amber-200/70 rounded text-xs text-ink-600">Linux</span><span class="px-2 py-1 bg-cream-100 border border-amber-200/70 rounded text-xs text-ink-600">RHEL</span><span class="px-2 py-1 bg-cream-100 border border-amber-200/70 rounded text-xs text-ink-600">Ansible</span>
                         </div>
                     </div>
                     <div class="p-6 flex flex-col h-[calc(100%-12rem)]">
                         <div class="flex justify-between items-start mb-2">
-                            <h3 class="text-lg font-bold text-white line-clamp-1">Server Infrastructure</h3>
+                            <h3 class="text-lg font-bold text-ink-900 line-clamp-1">Server Infrastructure</h3>
                         </div>
                         <span class="text-xs text-primary font-medium mb-3 block">System Administration</span>
-                        <p class="text-textSecondary text-sm mb-6 flex-grow line-clamp-3">Implementasi dan manajemen infrastruktur server Linux dengan sertifikasi RHCSA. Meliputi konfigurasi, monitoring, dan maintenance.</p>
+                        <p class="text-ink-600 text-sm mb-6 flex-grow line-clamp-3">Implementasi dan manajemen infrastruktur server Linux dengan sertifikasi RHCSA. Meliputi konfigurasi, monitoring, dan maintenance.</p>
                         <a href="/projects/server-infrastructure" class="inline-flex items-center space-x-2 text-primary hover:text-primaryHover transition-colors text-sm font-medium mt-auto">
                             <span>Lihat Detail</span>
                             <i data-lucide="arrow-right" class="w-4 h-4"></i>
                         </a>
                     </div>
                 </div>
-                <div class="project-card transition-all duration-500 glass-panel rounded-2xl overflow-hidden border border-white/10 group hover:border-primary/50" data-category="web">
+                <div class="project-card flex flex-col transition-all duration-500 bg-white border border-amber-200/60 shadow-card rounded-2xl overflow-hidden border border-amber-200/70 group hover:border-primary/50" data-category="web">
                     <div class="relative h-48 overflow-hidden">
                         <img src="/assets/img/project/demei.png" alt="Demei.id E-Commerce" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
                         <div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent opacity-80"></div>
                         <div class="absolute bottom-4 left-4 flex flex-wrap gap-2">
-                            <span class="px-2 py-1 bg-surface2 border border-white/10 rounded text-xs text-textSecondary">CodeIgniter</span><span class="px-2 py-1 bg-surface2 border border-white/10 rounded text-xs text-textSecondary">MySQL</span><span class="px-2 py-1 bg-surface2 border border-white/10 rounded text-xs text-textSecondary">SEO</span>
+                            <span class="px-2 py-1 bg-cream-100 border border-amber-200/70 rounded text-xs text-ink-600">CodeIgniter</span><span class="px-2 py-1 bg-cream-100 border border-amber-200/70 rounded text-xs text-ink-600">MySQL</span><span class="px-2 py-1 bg-cream-100 border border-amber-200/70 rounded text-xs text-ink-600">SEO</span>
                         </div>
                     </div>
                     <div class="p-6 flex flex-col h-[calc(100%-12rem)]">
                         <div class="flex justify-between items-start mb-2">
-                            <h3 class="text-lg font-bold text-white line-clamp-1">Demei.id E-Commerce</h3>
+                            <h3 class="text-lg font-bold text-ink-900 line-clamp-1">Demei.id E-Commerce</h3>
                         </div>
                         <span class="text-xs text-primary font-medium mb-3 block">Web Development</span>
-                        <p class="text-textSecondary text-sm mb-6 flex-grow line-clamp-3">Website e-commerce dengan optimasi SEO untuk produk kerajinan tangan. Dikembangkan dalam program P2MW.</p>
+                        <p class="text-ink-600 text-sm mb-6 flex-grow line-clamp-3">Website e-commerce dengan optimasi SEO untuk produk kerajinan tangan. Dikembangkan dalam program P2MW.</p>
                         <a href="/projects/demei-ecommerce" class="inline-flex items-center space-x-2 text-primary hover:text-primaryHover transition-colors text-sm font-medium mt-auto">
                             <span>Lihat Detail</span>
                             <i data-lucide="arrow-right" class="w-4 h-4"></i>
                         </a>
                     </div>
                 </div>
-                <div class="project-card transition-all duration-500 glass-panel rounded-2xl overflow-hidden border border-white/10 group hover:border-primary/50" data-category="web">
+                <div class="project-card flex flex-col transition-all duration-500 bg-white border border-amber-200/60 shadow-card rounded-2xl overflow-hidden border border-amber-200/70 group hover:border-primary/50" data-category="web">
                     <div class="relative h-48 overflow-hidden">
                         <img src="/assets/img/project/e-learning.png" alt="Platform E-Learning Wakil Penasihat Berjangka" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
                         <div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent opacity-80"></div>
                         <div class="absolute bottom-4 left-4 flex flex-wrap gap-2">
-                            <span class="px-2 py-1 bg-surface2 border border-white/10 rounded text-xs text-textSecondary">React</span><span class="px-2 py-1 bg-surface2 border border-white/10 rounded text-xs text-textSecondary">Node.js</span><span class="px-2 py-1 bg-surface2 border border-white/10 rounded text-xs text-textSecondary">PostgreSQL</span>
+                            <span class="px-2 py-1 bg-cream-100 border border-amber-200/70 rounded text-xs text-ink-600">React</span><span class="px-2 py-1 bg-cream-100 border border-amber-200/70 rounded text-xs text-ink-600">Node.js</span><span class="px-2 py-1 bg-cream-100 border border-amber-200/70 rounded text-xs text-ink-600">PostgreSQL</span>
                         </div>
                     </div>
                     <div class="p-6 flex flex-col h-[calc(100%-12rem)]">
                         <div class="flex justify-between items-start mb-2">
-                            <h3 class="text-lg font-bold text-white line-clamp-1">Platform E-Learning Wakil Penasihat Berjangka</h3>
+                            <h3 class="text-lg font-bold text-ink-900 line-clamp-1">Platform E-Learning Wakil Penasihat Berjangka</h3>
                         </div>
                         <span class="text-xs text-primary font-medium mb-3 block">Web Development</span>
-                        <p class="text-textSecondary text-sm mb-6 flex-grow line-clamp-3">Platform e-learning komprehensif untuk penasihat komoditas berjangka dengan manajemen kursus, streaming video, dan pelacakan sertifikasi.</p>
+                        <p class="text-ink-600 text-sm mb-6 flex-grow line-clamp-3">Platform e-learning komprehensif untuk penasihat komoditas berjangka dengan manajemen kursus, streaming video, dan pelacakan sertifikasi.</p>
                         <a href="/projects/elearning-berjangka" class="inline-flex items-center space-x-2 text-primary hover:text-primaryHover transition-colors text-sm font-medium mt-auto">
                             <span>Lihat Detail</span>
                             <i data-lucide="arrow-right" class="w-4 h-4"></i>
                         </a>
                     </div>
                 </div>
-                <div class="project-card transition-all duration-500 glass-panel rounded-2xl overflow-hidden border border-white/10 group hover:border-primary/50" data-category="web">
+                <div class="project-card flex flex-col transition-all duration-500 bg-white border border-amber-200/60 shadow-card rounded-2xl overflow-hidden border border-amber-200/70 group hover:border-primary/50" data-category="web">
                     <div class="relative h-48 overflow-hidden">
                         <img src="/assets/img/project/erp.png" alt="Sistem ERP Modul Gudang Keuangan Manager" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
                         <div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent opacity-80"></div>
                         <div class="absolute bottom-4 left-4 flex flex-wrap gap-2">
-                            <span class="px-2 py-1 bg-surface2 border border-white/10 rounded text-xs text-textSecondary">PHP</span><span class="px-2 py-1 bg-surface2 border border-white/10 rounded text-xs text-textSecondary">MySQL</span><span class="px-2 py-1 bg-surface2 border border-white/10 rounded text-xs text-textSecondary">CodeIgniter</span>
+                            <span class="px-2 py-1 bg-cream-100 border border-amber-200/70 rounded text-xs text-ink-600">PHP</span><span class="px-2 py-1 bg-cream-100 border border-amber-200/70 rounded text-xs text-ink-600">MySQL</span><span class="px-2 py-1 bg-cream-100 border border-amber-200/70 rounded text-xs text-ink-600">CodeIgniter</span>
                         </div>
                     </div>
                     <div class="p-6 flex flex-col h-[calc(100%-12rem)]">
                         <div class="flex justify-between items-start mb-2">
-                            <h3 class="text-lg font-bold text-white line-clamp-1">Sistem ERP Modul Gudang Keuangan Manager</h3>
+                            <h3 class="text-lg font-bold text-ink-900 line-clamp-1">Sistem ERP Modul Gudang Keuangan Manager</h3>
                         </div>
                         <span class="text-xs text-primary font-medium mb-3 block">Enterprise</span>
-                        <p class="text-textSecondary text-sm mb-6 flex-grow line-clamp-3">Sistem Perencanaan Sumber Daya Perusahaan dengan modul manajemen inventori gudang dan akuntansi keuangan untuk perusahaan textile Bandung.</p>
+                        <p class="text-ink-600 text-sm mb-6 flex-grow line-clamp-3">Sistem Perencanaan Sumber Daya Perusahaan dengan modul manajemen inventori gudang dan akuntansi keuangan untuk perusahaan textile Bandung.</p>
                         <a href="/projects/erp-gudang" class="inline-flex items-center space-x-2 text-primary hover:text-primaryHover transition-colors text-sm font-medium mt-auto">
                             <span>Lihat Detail</span>
                             <i data-lucide="arrow-right" class="w-4 h-4"></i>
                         </a>
                     </div>
                 </div>
-                <div class="project-card transition-all duration-500 glass-panel rounded-2xl overflow-hidden border border-white/10 group hover:border-primary/50" data-category="sysadmin">
+                <div class="project-card flex flex-col transition-all duration-500 bg-white border border-amber-200/60 shadow-card rounded-2xl overflow-hidden border border-amber-200/70 group hover:border-primary/50" data-category="sysadmin">
                     <div class="relative h-48 overflow-hidden">
                         <img src="/assets/img/project/ffth.png" alt="Dashboard Monitoring FFTH MikroTik" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
                         <div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent opacity-80"></div>
                         <div class="absolute bottom-4 left-4 flex flex-wrap gap-2">
-                            <span class="px-2 py-1 bg-surface2 border border-white/10 rounded text-xs text-textSecondary">Node.js</span><span class="px-2 py-1 bg-surface2 border border-white/10 rounded text-xs text-textSecondary">React</span><span class="px-2 py-1 bg-surface2 border border-white/10 rounded text-xs text-textSecondary">MikroTik API</span>
+                            <span class="px-2 py-1 bg-cream-100 border border-amber-200/70 rounded text-xs text-ink-600">Node.js</span><span class="px-2 py-1 bg-cream-100 border border-amber-200/70 rounded text-xs text-ink-600">React</span><span class="px-2 py-1 bg-cream-100 border border-amber-200/70 rounded text-xs text-ink-600">MikroTik API</span>
                         </div>
                     </div>
                     <div class="p-6 flex flex-col h-[calc(100%-12rem)]">
                         <div class="flex justify-between items-start mb-2">
-                            <h3 class="text-lg font-bold text-white line-clamp-1">Dashboard Monitoring FFTH MikroTik</h3>
+                            <h3 class="text-lg font-bold text-ink-900 line-clamp-1">Dashboard Monitoring FFTH MikroTik</h3>
                         </div>
                         <span class="text-xs text-primary font-medium mb-3 block">System Administration</span>
-                        <p class="text-textSecondary text-sm mb-6 flex-grow line-clamp-3">Dashboard pemantauan jaringan real-time untuk infrastruktur FFTH (Fiber-to-the-Home) dengan integrasi MikroTik dan analitik bandwidth.</p>
+                        <p class="text-ink-600 text-sm mb-6 flex-grow line-clamp-3">Dashboard pemantauan jaringan real-time untuk infrastruktur FFTH (Fiber-to-the-Home) dengan integrasi MikroTik dan analitik bandwidth.</p>
                         <a href="/projects/ffth-mikrotik" class="inline-flex items-center space-x-2 text-primary hover:text-primaryHover transition-colors text-sm font-medium mt-auto">
                             <span>Lihat Detail</span>
                             <i data-lucide="arrow-right" class="w-4 h-4"></i>
                         </a>
                     </div>
                 </div>
-                <div class="project-card transition-all duration-500 glass-panel rounded-2xl overflow-hidden border border-white/10 group hover:border-primary/50" data-category="web">
+                <div class="project-card flex flex-col transition-all duration-500 bg-white border border-amber-200/60 shadow-card rounded-2xl overflow-hidden border border-amber-200/70 group hover:border-primary/50" data-category="web">
                     <div class="relative h-48 overflow-hidden">
                         <img src="/assets/img/project/shafa-store.png" alt="E-Commerce Shafa Store" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
                         <div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent opacity-80"></div>
                         <div class="absolute bottom-4 left-4 flex flex-wrap gap-2">
-                            <span class="px-2 py-1 bg-surface2 border border-white/10 rounded text-xs text-textSecondary">CodeIgniter</span><span class="px-2 py-1 bg-surface2 border border-white/10 rounded text-xs text-textSecondary">MySQL</span><span class="px-2 py-1 bg-surface2 border border-white/10 rounded text-xs text-textSecondary">Payment Gateway</span>
+                            <span class="px-2 py-1 bg-cream-100 border border-amber-200/70 rounded text-xs text-ink-600">CodeIgniter</span><span class="px-2 py-1 bg-cream-100 border border-amber-200/70 rounded text-xs text-ink-600">MySQL</span><span class="px-2 py-1 bg-cream-100 border border-amber-200/70 rounded text-xs text-ink-600">Payment Gateway</span>
                         </div>
                     </div>
                     <div class="p-6 flex flex-col h-[calc(100%-12rem)]">
                         <div class="flex justify-between items-start mb-2">
-                            <h3 class="text-lg font-bold text-white line-clamp-1">E-Commerce Shafa Store</h3>
+                            <h3 class="text-lg font-bold text-ink-900 line-clamp-1">E-Commerce Shafa Store</h3>
                         </div>
                         <span class="text-xs text-primary font-medium mb-3 block">E-Commerce</span>
-                        <p class="text-textSecondary text-sm mb-6 flex-grow line-clamp-3">Platform e-commerce untuk distribusi fashion sarimbit dengan manajemen inventori, integrasi pembayaran, dan pelacakan pengiriman.</p>
+                        <p class="text-ink-600 text-sm mb-6 flex-grow line-clamp-3">Platform e-commerce untuk distribusi fashion sarimbit dengan manajemen inventori, integrasi pembayaran, dan pelacakan pengiriman.</p>
                         <a href="/projects/shafa-store" class="inline-flex items-center space-x-2 text-primary hover:text-primaryHover transition-colors text-sm font-medium mt-auto">
                             <span>Lihat Detail</span>
                             <i data-lucide="arrow-right" class="w-4 h-4"></i>
                         </a>
                     </div>
                 </div>
-                <div class="project-card transition-all duration-500 glass-panel rounded-2xl overflow-hidden border border-white/10 group hover:border-primary/50" data-category="web">
+                <div class="project-card flex flex-col transition-all duration-500 bg-white border border-amber-200/60 shadow-card rounded-2xl overflow-hidden border border-amber-200/70 group hover:border-primary/50" data-category="web">
                     <div class="relative h-48 overflow-hidden">
                         <img src="/assets/img/project/mantra-jaya.png" alt="E-Commerce Mantra Jaya Tani" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
                         <div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent opacity-80"></div>
                         <div class="absolute bottom-4 left-4 flex flex-wrap gap-2">
-                            <span class="px-2 py-1 bg-surface2 border border-white/10 rounded text-xs text-textSecondary">PHP</span><span class="px-2 py-1 bg-surface2 border border-white/10 rounded text-xs text-textSecondary">MySQL</span><span class="px-2 py-1 bg-surface2 border border-white/10 rounded text-xs text-textSecondary">Bootstrap</span>
+                            <span class="px-2 py-1 bg-cream-100 border border-amber-200/70 rounded text-xs text-ink-600">PHP</span><span class="px-2 py-1 bg-cream-100 border border-amber-200/70 rounded text-xs text-ink-600">MySQL</span><span class="px-2 py-1 bg-cream-100 border border-amber-200/70 rounded text-xs text-ink-600">Bootstrap</span>
                         </div>
                     </div>
                     <div class="p-6 flex flex-col h-[calc(100%-12rem)]">
                         <div class="flex justify-between items-start mb-2">
-                            <h3 class="text-lg font-bold text-white line-clamp-1">E-Commerce Mantra Jaya Tani</h3>
+                            <h3 class="text-lg font-bold text-ink-900 line-clamp-1">E-Commerce Mantra Jaya Tani</h3>
                         </div>
                         <span class="text-xs text-primary font-medium mb-3 block">E-Commerce</span>
-                        <p class="text-textSecondary text-sm mb-6 flex-grow line-clamp-3">Platform e-commerce untuk penjualan perlengkapan dan supplies pertanian dengan antarmuka ramah petani dan manajemen pesanan bulk.</p>
+                        <p class="text-ink-600 text-sm mb-6 flex-grow line-clamp-3">Platform e-commerce untuk penjualan perlengkapan dan supplies pertanian dengan antarmuka ramah petani dan manajemen pesanan bulk.</p>
                         <a href="/projects/mantra-jaya-tani" class="inline-flex items-center space-x-2 text-primary hover:text-primaryHover transition-colors text-sm font-medium mt-auto">
                             <span>Lihat Detail</span>
                             <i data-lucide="arrow-right" class="w-4 h-4"></i>
                         </a>
                     </div>
                 </div>
-                <div class="project-card transition-all duration-500 glass-panel rounded-2xl overflow-hidden border border-white/10 group hover:border-primary/50" data-category="other">
+                <div class="project-card flex flex-col transition-all duration-500 bg-white border border-amber-200/60 shadow-card rounded-2xl overflow-hidden border border-amber-200/70 group hover:border-primary/50" data-category="other">
                     <div class="relative h-48 overflow-hidden">
                         <img src="/assets/img/project/aiwe.png" alt="Bot Crypto AIWE" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
                         <div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent opacity-80"></div>
                         <div class="absolute bottom-4 left-4 flex flex-wrap gap-2">
-                            <span class="px-2 py-1 bg-surface2 border border-white/10 rounded text-xs text-textSecondary">Python</span><span class="px-2 py-1 bg-surface2 border border-white/10 rounded text-xs text-textSecondary">Binance API</span><span class="px-2 py-1 bg-surface2 border border-white/10 rounded text-xs text-textSecondary">Machine Learning</span>
+                            <span class="px-2 py-1 bg-cream-100 border border-amber-200/70 rounded text-xs text-ink-600">Python</span><span class="px-2 py-1 bg-cream-100 border border-amber-200/70 rounded text-xs text-ink-600">Binance API</span><span class="px-2 py-1 bg-cream-100 border border-amber-200/70 rounded text-xs text-ink-600">Machine Learning</span>
                         </div>
                     </div>
                     <div class="p-6 flex flex-col h-[calc(100%-12rem)]">
                         <div class="flex justify-between items-start mb-2">
-                            <h3 class="text-lg font-bold text-white line-clamp-1">Bot Crypto AIWE</h3>
+                            <h3 class="text-lg font-bold text-ink-900 line-clamp-1">Bot Crypto AIWE</h3>
                         </div>
                         <span class="text-xs text-primary font-medium mb-3 block">Trading</span>
-                        <p class="text-textSecondary text-sm mb-6 flex-grow line-clamp-3">Bot trading cryptocurrency otomatis dengan analisis pasar berbasis AI, manajemen risiko, dan dukungan multi-exchange.</p>
+                        <p class="text-ink-600 text-sm mb-6 flex-grow line-clamp-3">Bot trading cryptocurrency otomatis dengan analisis pasar berbasis AI, manajemen risiko, dan dukungan multi-exchange.</p>
                         <a href="/projects/bot-crypto-aiwe" class="inline-flex items-center space-x-2 text-primary hover:text-primaryHover transition-colors text-sm font-medium mt-auto">
                             <span>Lihat Detail</span>
                             <i data-lucide="arrow-right" class="w-4 h-4"></i>
                         </a>
                     </div>
                 </div>
-                <div class="project-card transition-all duration-500 glass-panel rounded-2xl overflow-hidden border border-white/10 group hover:border-primary/50" data-category="other">
+                <div class="project-card flex flex-col transition-all duration-500 bg-white border border-amber-200/60 shadow-card rounded-2xl overflow-hidden border border-amber-200/70 group hover:border-primary/50" data-category="other">
                     <div class="relative h-48 overflow-hidden">
                         <img src="/assets/img/project/ea.png" alt="Expert Advisor Scalping XAUUSD M1" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
                         <div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent opacity-80"></div>
                         <div class="absolute bottom-4 left-4 flex flex-wrap gap-2">
-                            <span class="px-2 py-1 bg-surface2 border border-white/10 rounded text-xs text-textSecondary">MQL5</span><span class="px-2 py-1 bg-surface2 border border-white/10 rounded text-xs text-textSecondary">MT5</span><span class="px-2 py-1 bg-surface2 border border-white/10 rounded text-xs text-textSecondary">Algorithmic Trading</span>
+                            <span class="px-2 py-1 bg-cream-100 border border-amber-200/70 rounded text-xs text-ink-600">MQL5</span><span class="px-2 py-1 bg-cream-100 border border-amber-200/70 rounded text-xs text-ink-600">MT5</span><span class="px-2 py-1 bg-cream-100 border border-amber-200/70 rounded text-xs text-ink-600">Algorithmic Trading</span>
                         </div>
                     </div>
                     <div class="p-6 flex flex-col h-[calc(100%-12rem)]">
                         <div class="flex justify-between items-start mb-2">
-                            <h3 class="text-lg font-bold text-white line-clamp-1">Expert Advisor Scalping XAUUSD M1</h3>
+                            <h3 class="text-lg font-bold text-ink-900 line-clamp-1">Expert Advisor Scalping XAUUSD M1</h3>
                         </div>
                         <span class="text-xs text-primary font-medium mb-3 block">Trading</span>
-                        <p class="text-textSecondary text-sm mb-6 flex-grow line-clamp-3">Expert advisor scalping high-frequency untuk trading emas (XAUUSD) pada timeframe 1-menit dengan manajemen risiko canggih.</p>
+                        <p class="text-ink-600 text-sm mb-6 flex-grow line-clamp-3">Expert advisor scalping high-frequency untuk trading emas (XAUUSD) pada timeframe 1-menit dengan manajemen risiko canggih.</p>
                         <a href="/projects/ea-xauusd" class="inline-flex items-center space-x-2 text-primary hover:text-primaryHover transition-colors text-sm font-medium mt-auto">
                             <span>Lihat Detail</span>
                             <i data-lucide="arrow-right" class="w-4 h-4"></i>
@@ -398,11 +390,11 @@
                     // Remove active class from all
                     filterBtns.forEach(b => {
                         b.classList.remove('active', 'border-primary', 'text-white');
-                        b.classList.add('border-transparent', 'text-textSecondary');
+                        b.classList.add('border-transparent', 'text-ink-600');
                     });
                     // Add active class to clicked
                     btn.classList.add('active', 'border-primary', 'text-white');
-                    btn.classList.remove('border-transparent', 'text-textSecondary');
+                    btn.classList.remove('border-transparent', 'text-ink-600');
                     filterProjects();
                 });
             });
